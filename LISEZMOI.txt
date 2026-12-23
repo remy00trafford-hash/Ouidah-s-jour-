@@ -1,0 +1,19 @@
+Photos du site : fichiers .jpg dans ce dossier, avec exactement ces noms.
+Pour changer une photo, remplace le fichier en gardant le même nom.
+
+  alozo-1.jpg
+  alozo-2.jpg
+  arene-de-ouidah-1.jpg
+  basilique-de-ouidah-1.jpg
+  blue-moon-bar-grill-1.jpg
+  foret-sacree-de-kpasse-1.jpg
+  fort-francais-ouidah-1.jpg
+  kole-1.jpg
+  la-casa-del-papa-1.jpg
+  native-hotels-ouidah-1.jpg
+  nature-luxury-lodge-1.jpg
+  place-chacha-1.jpg
+  porte-du-non-retour-1.jpg
+  residence-mga-1.jpg
+  restaurant-l-amicale-1.jpg
+  temple-des-pythons-1.jpg

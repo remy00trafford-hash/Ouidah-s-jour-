@@ -1,0 +1,973 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Ouidah Séjour</title>
+<meta name="claude:search" content="Guide-annuaire mobile pour les visiteurs des Vodun Days 2027 à Ouidah (Bénin). On cherche un hôtel, un restaurant ou un site à visiter, on filtre par distance, puis on écrit à l'établissement sur WhatsApp. Page bilingue français et anglais avec plan schématique, compte à rebours et FAQ. Parent d'un annuaire de voyage ou d'un guide de festival.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Hôtels, restaurants et sites à visiter à Ouidah pendant les Vodun Days, du 2 au 9 janvier 2027. Contact direct par WhatsApp.">
+<meta property="og:title" content="Ouidah Séjour : où dormir, manger et visiter pendant les Vodun Days">
+<meta property="og:description" content="Adresses sélectionnées à Ouidah, du 2 au 9 janvier 2027. Contact direct par WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+/* Layout concept : bandeau rouge sang et charbon en tête, résultats clairs en cartes, sections éditoriales dessous, plan schématique en alternative à la liste. */
+:root{
+  --bg:#F2EDE8; --surface:#FFFFFF; --ink:#1B1613; --muted:#5F544D; --line:#DDD1C6; --chip:#EADFD3;
+  --brand:#1A1412; --brand-2:#C4161F; --on-brand:#FFF6EE; --on-brand-muted:#F2DDD0;
+  --accent:#8A4B2A; --red:#D0202A; --gold:#DB9A63; --wa:#12803F; --on-wa:#FFFFFF; --focus:#1F6FEB;
+  --c-dormir:#8A4B2A; --c-manger:#C8202A; --c-visiter:#2F6B57;
+  --shadow:0 1px 2px rgba(22,34,28,.08),0 6px 18px rgba(22,34,28,.06);
+  --f-display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#14100E; --surface:#211A17; --ink:#F2E9E1; --muted:#B5A79B; --line:#392E28; --chip:#2B221D;
+  --brand:#0E0A09; --brand-2:#B0141C; --on-brand:#FFF6EE; --on-brand-muted:#EBD6C9;
+  --accent:#E0A070; --red:#F2444D; --gold:#DB9A63; --wa:#1E9B53; --on-wa:#06150C; --focus:#7DB1FF;
+  --c-dormir:#DB9A63; --c-manger:#F2444D; --c-visiter:#5FB79A;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 6px 18px rgba(0,0,0,.25); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#14100E; --surface:#211A17; --ink:#F2E9E1; --muted:#B5A79B; --line:#392E28; --chip:#2B221D;
+  --brand:#0E0A09; --brand-2:#B0141C; --on-brand:#FFF6EE; --on-brand-muted:#EBD6C9;
+  --accent:#E0A070; --red:#F2444D; --gold:#DB9A63; --wa:#1E9B53; --on-wa:#06150C; --focus:#7DB1FF;
+  --c-dormir:#DB9A63; --c-manger:#F2444D; --c-visiter:#5FB79A;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 6px 18px rgba(0,0,0,.25); color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--f-body);padding-bottom:76px;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--brand);z-index:60}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.1}
+
+/* En-tête */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--brand);color:var(--on-brand)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:10px}
+.brand{font-family:var(--f-display);font-weight:800;font-size:1.15rem;letter-spacing:.01em;text-decoration:none;display:flex;align-items:center;gap:8px}
+.brand i{width:12px;height:12px;background:var(--gold);transform:rotate(45deg);display:inline-block}
+.tools{display:flex;gap:8px}
+.seg{display:inline-flex;border:1px solid rgba(242,241,228,.35);border-radius:999px;overflow:hidden}
+.seg button{background:none;border:0;padding:6px 12px;min-height:36px;font-weight:700;font-size:.82rem;color:var(--on-brand-muted);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--on-brand);color:var(--brand)}
+
+/* Hero */
+.hero{background:radial-gradient(520px 260px at 92% -10%,rgba(219,154,99,.25),transparent 70%),linear-gradient(170deg,var(--brand-2),var(--brand));color:var(--on-brand)}
+.hero .wrap{padding-block:28px 34px}
+.eyebrow{display:inline-block;font-weight:700;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-size:clamp(2rem,7.5vw,3.6rem);font-weight:800;margin-top:10px;max-width:15ch}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 70%,rgba(219,154,99,.6) 70%)}
+.hero p.sub{margin:14px 0 0;max-width:52ch;color:var(--on-brand-muted)}
+.count{display:flex;gap:10px;margin-top:18px;align-items:stretch;flex-wrap:wrap}
+.count div{background:rgba(242,241,228,.1);border:1px solid rgba(242,241,228,.2);border-radius:12px;padding:8px 14px;min-width:72px;text-align:center}
+.count b{display:block;font:800 1.6rem/1 var(--f-display);font-variant-numeric:tabular-nums}
+.count span{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--on-brand-muted)}
+.count .msg{display:flex;align-items:center;font-weight:700;color:var(--gold)}
+.search{margin-top:22px;position:relative;max-width:640px}
+.search input{width:100%;height:56px;border-radius:16px;border:2px solid transparent;padding:0 16px 0 50px;font:inherit;font-size:1.05rem;background:var(--surface);color:var(--ink)}
+.search svg{position:absolute;left:16px;top:17px;width:22px;height:22px;color:var(--muted)}
+.intents{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px;max-width:640px}
+.intent{min-height:84px;border-radius:16px;border:1px solid rgba(242,241,228,.25);background:rgba(242,241,228,.08);color:var(--on-brand);padding:10px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;font-weight:700;font-size:.9rem;cursor:pointer;line-height:1.2}
+.intent svg{width:26px;height:26px;color:var(--gold)}
+.intent:hover{background:rgba(242,241,228,.16)}
+.trust{background:var(--chip);border-bottom:1px solid var(--line)}
+.trust .wrap{padding-block:10px;font-size:.85rem;color:var(--muted);display:flex;gap:6px 18px;flex-wrap:wrap}
+
+/* Résultats */
+section{scroll-margin-top:68px}
+.res{padding-block:26px 8px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.tabs,.chips{display:flex;gap:8px;flex-wrap:wrap}
+.tab,.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-weight:700;cursor:pointer;font-size:.92rem}
+.tab[aria-pressed="true"]{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
+.chip{background:var(--chip);font-weight:500;font-size:.88rem;min-height:40px;padding:0 14px}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.row2{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:12px}
+select{min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:0 10px;font:inherit;font-size:.9rem}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:20px 0 12px;flex-wrap:wrap}
+.head h2{font-size:1.5rem}
+.count-n{color:var(--muted);font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;min-width:0;box-shadow:var(--shadow)}
+.card .open{text-decoration:none;display:block;color:inherit}
+.ph{position:relative;aspect-ratio:16/10;max-width:100%;background:var(--brand);overflow:hidden}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.fb{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:14px;color:#fff;background:
+  radial-gradient(circle at 85% 15%,rgba(255,255,255,.18),transparent 45%),
+  repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 10px,transparent 10px 20px),
+  linear-gradient(160deg,var(--cc),#140e0c)}
+.fb svg{width:34px;height:34px;opacity:.9}
+.fb b{font:800 1.05rem/1.15 var(--f-display);text-wrap:balance}
+.cat-dormir{--cc:var(--c-dormir)} .cat-manger{--cc:var(--c-manger)} .cat-visiter{--cc:var(--c-visiter)}
+.tag{position:absolute;left:10px;top:10px;z-index:2;background:rgba(10,20,16,.78);color:#fff;border-radius:999px;font-size:.74rem;font-weight:700;padding:3px 10px;display:flex;gap:6px;align-items:center}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--cc,#fff);display:inline-block}
+.cbody{padding:14px 14px 6px;flex:1}
+.cbody h3{font-size:1.2rem}
+.meta{display:flex;gap:6px 12px;flex-wrap:wrap;color:var(--muted);font-size:.88rem;margin-top:6px}
+.ok{color:var(--wa);font-weight:700}
+.price{margin-top:8px;font-weight:700;font-size:.92rem}
+.vf{display:inline-block;margin-left:6px;font-size:.72rem;font-weight:800;color:var(--wa);border:1px solid var(--wa);border-radius:999px;padding:1px 8px;vertical-align:middle}
+.acts{display:flex;gap:8px;padding:10px 14px 14px;flex-wrap:wrap}
+.btn{min-height:48px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 16px;font-weight:700;text-decoration:none;border:1px solid var(--line);background:var(--surface);cursor:pointer;font-size:.95rem}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.wa{background:var(--wa);border-color:var(--wa);color:var(--on-wa);flex:1 1 150px}
+.btn.alt{flex:1 1 110px}
+.btn.big{width:100%;font-size:1.05rem}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:16px;padding:28px;text-align:center}
+.more{display:flex;justify-content:center;margin:20px 0 4px}
+
+/* Plan */
+.plan{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:10px;box-shadow:var(--shadow)}
+.plan svg{width:100%;height:auto;display:block;max-width:100%}
+.plan .gl{stroke:var(--line);stroke-width:1}
+.plan text{fill:var(--muted);font:600 9px var(--f-body)}
+.mk{cursor:pointer}
+.mk circle{stroke:var(--surface);stroke-width:2.5}
+.mk text{fill:#fff;font:800 10px var(--f-body);text-anchor:middle;pointer-events:none}
+.mk.sel circle{stroke:var(--ink);stroke-width:3}
+.pm{margin-top:12px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.82rem;color:var(--muted);padding:6px 4px 0}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+
+/* Sections */
+.band{padding-block:30px}
+.band h2{font-size:1.6rem;margin-bottom:12px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
+.form{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin-top:14px}
+.form label{display:grid;gap:4px;font-weight:700;font-size:.88rem}
+.form input,.form select{min-height:48px;width:100%;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;font:inherit}
+.note{color:var(--muted);font-size:.88rem;margin:10px 0 0}
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;font-weight:700;padding:12px 0;min-height:48px;display:flex;align-items:center}
+details p{margin:0 0 14px;color:var(--muted)}
+footer{background:var(--brand);color:var(--on-brand-muted);font-size:.86rem}
+footer .wrap{padding-block:22px}
+footer b{color:var(--on-brand)}
+
+/* Navigation basse + bouton d'aide */
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--surface);border-top:1px solid var(--line);padding:6px max(8px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px));display:grid;grid-template-columns:repeat(5,1fr);gap:2px}
+.nav button{background:none;border:0;min-height:52px;border-radius:10px;display:flex;flex-direction:column;gap:2px;align-items:center;justify-content:center;font-size:.72rem;font-weight:700;color:var(--muted);cursor:pointer}
+.nav svg{width:22px;height:22px}
+.nav button[aria-current="true"]{color:var(--brand);background:var(--chip)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .nav button[aria-current="true"]{color:var(--gold)}}
+:root[data-theme="dark"] .nav button[aria-current="true"]{color:var(--gold)}
+.help{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(78px + env(safe-area-inset-bottom,0px));z-index:45;background:var(--wa);color:var(--on-wa);border-radius:999px;min-height:48px;padding:0 18px;display:inline-flex;align-items:center;gap:8px;font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.help svg{width:20px;height:20px}
+
+/* Fiche détaillée */
+.sheet{position:fixed;inset:0;z-index:80;background:var(--bg);overflow-y:auto;overscroll-behavior:contain}
+.sheet .in{max-width:760px;margin:0 auto;min-height:100%;background:var(--bg);display:flex;flex-direction:column}
+.stop{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:calc(8px + env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) 8px max(12px,env(safe-area-inset-left,0px));background:var(--brand);color:var(--on-brand)}
+.stop button{background:rgba(242,241,228,.12);color:var(--on-brand);border:1px solid rgba(242,241,228,.3);border-radius:12px;min-height:44px;padding:0 14px;font-weight:700;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.stop svg{width:18px;height:18px}
+.gal{position:relative}
+.rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail .slide{flex:0 0 100%;min-width:0;scroll-snap-align:start}
+.rail .ph{aspect-ratio:4/3;max-height:56vh;width:100%}
+.gnav{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:rgba(10,20,16,.7);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.gnav.l{left:10px}.gnav.r{right:10px}
+.gnav svg{width:22px;height:22px}
+.credit{display:none;font-size:.74rem;color:var(--muted);padding:6px 16px 0}
+.ph.nofoto + .credit{display:none}
+.sb{padding:18px max(16px,env(safe-area-inset-left,0px)) 24px;display:grid;gap:14px;flex:1;align-content:start}
+.sb h2{font-size:1.9rem}
+.kv{display:grid;gap:8px}
+.kv div{display:flex;gap:10px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:8px;min-width:0}
+.kv dt{flex:0 0 96px;color:var(--muted);font-size:.86rem}
+.kv dd{margin:0;font-weight:500;min-width:0;overflow-wrap:anywhere}
+.two{display:flex;gap:10px;flex-wrap:wrap}
+.cta{position:sticky;bottom:0;z-index:5;background:var(--bg);border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:100;background:var(--ink);color:var(--bg);border-radius:12px;padding:10px 16px;font-weight:700;max-width:calc(100% - 32px)}
+
+/* Sections éditoriales */
+.sec{padding-block:40px}
+.sec h2{font-size:clamp(1.7rem,5.5vw,2.4rem);margin-bottom:10px}
+.lead{margin:0 0 22px;color:var(--muted);max-width:62ch}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;counter-reset:s}
+.steps li{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;counter-increment:s;box-shadow:var(--shadow)}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--red);color:#fff;font:800 1.1rem var(--f-display);margin-bottom:12px}
+.steps b{display:block;font:800 1.2rem var(--f-display);margin-bottom:4px}
+.steps span{color:var(--muted)}
+.sec.dark{background:var(--brand);color:var(--on-brand)}
+.sec.dark .lead{color:var(--on-brand-muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:20px}
+.stats div{border-top:2px solid var(--red);padding-top:12px}
+.stats b{display:block;font:800 clamp(2.2rem,9vw,3.2rem)/1 var(--f-display);color:var(--gold);font-variant-numeric:tabular-nums;margin-bottom:6px}
+.stats span{color:var(--on-brand-muted);font-size:.95rem}
+.note2{margin:22px 0 0;color:var(--on-brand-muted);font-size:.92rem;max-width:62ch}
+.routes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.route{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}
+.route h3{font-size:1.3rem;margin-bottom:6px}
+.route p{margin:0 0 14px;color:var(--muted)}
+.route ol{margin:0;padding-left:22px;display:grid;gap:10px}
+.route a{font-weight:700;text-decoration-color:var(--accent);text-underline-offset:3px}
+.contact{background:linear-gradient(170deg,var(--brand-2),var(--brand));color:var(--on-brand)}
+.contact .wrap{padding-block:40px;display:grid;gap:14px;justify-items:start}
+.contact h2{font-size:clamp(1.7rem,5.5vw,2.4rem)}
+.contact p{margin:0;color:var(--on-brand-muted);max-width:56ch}
+.fcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-bottom:22px}
+.fcols h4{margin:0 0 8px;color:var(--on-brand);font:800 1rem var(--f-display)}
+.fcols a{display:block;padding:5px 0;color:var(--on-brand-muted);overflow-wrap:anywhere}
+/* En-tête bureau, héros, cartes */
+.dnav{display:none;gap:2px;flex-wrap:nowrap}
+.dnav button{background:none;border:0;color:var(--on-brand-muted);font-weight:700;font-size:.9rem;min-height:40px;padding:0 11px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.dnav button:hover{background:rgba(255,246,238,.14);color:var(--on-brand)}
+.hero-grid{display:grid;gap:28px;align-items:center}
+.hero-txt{min-width:0}
+.hero-fig{display:none;margin:0;min-width:0}
+.hero-fig img{display:block;width:100%;aspect-ratio:5/6;object-fit:cover;border-radius:22px;border:1px solid rgba(255,246,238,.28);box-shadow:0 22px 50px rgba(0,0,0,.4)}
+.hero-fig figcaption{margin-top:10px;font-size:.84rem;color:var(--on-brand-muted)}
+.card{color:var(--ink);transition:transform .18s ease,box-shadow .18s ease}
+.chip,.tab{color:var(--ink)}
+.sec.dark .chip[aria-pressed="true"]{background:var(--on-brand);color:var(--brand);border-color:var(--on-brand)}
+.ph img{transition:transform .5s ease}
+@media (hover:hover){.card:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(0,0,0,.1),0 14px 30px rgba(0,0,0,.14)}.card:hover .ph img{transform:scale(1.04)}}
+
+/* Carte de la commune */
+.mapwrap{display:grid;gap:12px;min-width:0}
+.map{position:relative;height:clamp(360px,64vh,680px);border-radius:18px;overflow:hidden;border:1px solid var(--line);background:
+  repeating-linear-gradient(0deg,rgba(138,75,42,.07) 0 1px,transparent 1px 48px),
+  repeating-linear-gradient(90deg,rgba(138,75,42,.07) 0 1px,transparent 1px 48px),var(--chip);
+  touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;box-shadow:var(--shadow)}
+.map:active{cursor:grabbing}
+.tiles,.mk-layer{position:absolute;inset:0}
+.tile{position:absolute;left:0;top:0;width:256px;height:256px;max-width:none;pointer-events:none;user-select:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tiles{filter:brightness(.78) contrast(1.05)}}
+:root[data-theme="dark"] .tiles{filter:brightness(.78) contrast(1.05)}
+.pin{position:absolute;left:0;top:0;width:32px;height:32px;margin:-16px 0 0 -16px;border-radius:50%;border:3px solid #fff;background:var(--cc,var(--brand));color:#fff;display:grid;place-items:center;padding:0;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.4);font:800 .8rem var(--f-body)}
+.pin::after{content:"";position:absolute;inset:-8px;border-radius:50%}
+.pin svg{width:16px;height:16px}
+.pin.sel{width:42px;height:42px;margin:-21px 0 0 -21px;z-index:5;outline:3px solid var(--ink);outline-offset:2px}
+.pin.clu{background:var(--brand);width:38px;height:38px;margin:-19px 0 0 -19px;font-size:.95rem}
+.ctr{position:absolute;left:0;top:0;width:16px;height:16px;margin:-8px 0 0 -8px;background:var(--gold);border:2px solid var(--ink);transform-origin:center;pointer-events:none}
+.mctl{position:absolute;right:10px;top:10px;display:grid;gap:6px;z-index:8}
+.mctl button,.mviews button{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;min-width:44px;min-height:44px;font:800 1.3rem var(--f-body);cursor:pointer;box-shadow:var(--shadow)}
+.mviews{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap;z-index:8;max-width:calc(100% - 76px)}
+.mviews button{font-size:.84rem;padding:0 12px;min-height:40px}
+.mattr{position:absolute;right:6px;bottom:4px;z-index:8;background:rgba(255,255,255,.82);color:#222;font-size:.68rem;padding:1px 6px;border-radius:6px}
+.mattr a{color:#222}
+.mnote{position:absolute;left:10px;right:10px;bottom:10px;z-index:8;background:var(--surface);color:var(--muted);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:.82rem}
+.mhint{margin:0;font-size:.84rem;color:var(--muted)}
+.mnote a,.mnote button{color:var(--accent)}
+.mnote button{background:none;border:0;padding:0;font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}
+.osmframe{display:block;width:100%;height:clamp(360px,64vh,680px);border:1px solid var(--line);border-radius:18px}
+.sec.dark .mhint,.sec.dark .legend{color:var(--on-brand-muted)}
+.selrow{display:grid;grid-template-columns:minmax(0,36%) minmax(0,1fr)}
+.selph{display:block;min-width:0}
+.selph .ph{aspect-ratio:auto;height:100%;min-height:150px}
+.selin{padding:14px;min-width:0}
+@media (max-width:560px){.selrow{grid-template-columns:1fr}.selph .ph{aspect-ratio:16/8;height:auto;min-height:0}}
+
+/* Tailles d'écran */
+@media (min-width:760px){.intents{max-width:720px}}
+@media (min-width:900px){
+  .nav{display:none} body{padding-bottom:0}
+  .help{bottom:calc(20px + env(safe-area-inset-bottom,0px))}
+  .dnav{display:flex}
+  .hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px}
+  .hero-fig{display:block}
+  .hero .wrap{padding-block:44px 52px}
+  .sheet .in{max-width:1080px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-rows:auto 1fr auto;min-height:100%}
+  .sheet .stop{grid-column:1/-1}
+  .sheet .gal{grid-column:1;grid-row:2;align-self:start;position:sticky;top:72px}
+  .sheet .sb{grid-column:2;grid-row:2}
+  .sheet .cta{grid-column:1/-1;grid-row:3}
+}
+@media (min-width:1400px){.wrap{max-width:1240px}}
+@media (max-width:380px){
+  .brand{font-size:1rem}
+  .seg button{padding:6px 9px}
+  .hero h1{font-size:1.85rem}
+  .intents{gap:6px}
+  .intent{font-size:.8rem;min-height:76px;padding:8px 4px}
+  .count div{min-width:60px;padding:8px 10px}
+  .tab{padding:0 12px}
+  .btn{padding:0 12px}
+  .mviews button{font-size:.78rem;padding:0 9px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" id="brand"><i></i><span id="brandName">Ouidah Séjour</span></a>
+    <nav class="dnav" id="dnav" aria-label="Navigation principale"></nav>
+    <div class="tools">
+      <div class="seg" id="curSeg" role="group" aria-label="Devise" hidden>
+        <button type="button" data-cur="FCFA" aria-pressed="true">FCFA</button>
+        <button type="button" data-cur="EUR" aria-pressed="false">EUR</button>
+      </div>
+      <div class="seg" role="group" aria-label="Langue">
+        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-txt">
+      <span class="eyebrow" data-i="eyebrow"></span>
+      <h1 id="h1"></h1>
+      <p class="sub" data-i="sub"></p>
+      <div class="count" id="count" aria-live="off"></div>
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="q" type="search" inputmode="search" autocomplete="off" aria-label="Recherche">
+      </div>
+      <div class="intents">
+        <button type="button" class="intent" data-go="dormir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18V7M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.6"/></svg><span data-i="iDormir"></span></button>
+        <button type="button" class="intent" data-go="manger"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8M4 3v5a3 3 0 0 0 6 0V3M7 11v10M17 21V3c-2.5 1.5-3.5 4-3.5 7.5V14H17"/></svg><span data-i="iManger"></span></button>
+        <button type="button" class="intent" data-go="visiter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-i="iVisiter"></span></button>
+      </div>
+      </div>
+      <figure class="hero-fig" id="heroFig" hidden></figure>
+    </div>
+  </section>
+  <div class="trust"><div class="wrap" id="trust"></div></div>
+
+  <section id="resultats" class="res">
+    <div class="wrap">
+      <div class="bar">
+        <div class="tabs" id="tabs" role="group"></div>
+        <div class="seg" id="viewSeg" role="group" style="border-color:var(--line)">
+          <button type="button" data-view="list" aria-pressed="true" style="color:var(--muted)"></button>
+          <button type="button" data-view="map" aria-pressed="false" style="color:var(--muted)"></button>
+        </div>
+      </div>
+      <div class="row2">
+        <div class="chips" id="chips" role="group"></div>
+        <label style="display:flex;gap:8px;align-items:center;font-size:.88rem;color:var(--muted)"><span id="sortLbl"></span>
+          <select id="sort"></select></label>
+      </div>
+      <div id="out"></div>
+    </div>
+  </section>
+
+  <section id="carte" class="sec dark"><div class="wrap"><h2 id="carteT"></h2><p class="lead" id="carteL"></p><div class="chips" id="carteChips" role="group" style="margin-bottom:14px"></div><div id="mapB"></div><div class="legend" id="carteLeg"></div></div></section>
+
+  <section id="comment" class="sec"><div class="wrap"><h2 id="howT"></h2><p class="lead" id="howS"></p><ol class="steps" id="steps"></ol></div></section>
+
+  <section id="vodun" class="sec dark"><div class="wrap"><h2 id="vodT"></h2><p class="lead" id="vodP"></p><div class="stats" id="stats"></div><p class="note2" id="vodN"></p></div></section>
+
+  <section id="sites" class="sec"><div class="wrap"><h2 id="sitT"></h2><div class="grid" id="sitG"></div></div></section>
+
+  <section id="parcours" class="sec" style="padding-top:8px"><div class="wrap"><h2 id="rouT"></h2><div class="routes" id="rouG"></div></div></section>
+
+  <section id="partenaires" class="band">
+    <div class="wrap"><div class="panel">
+      <h2 data-i="pTitle"></h2>
+      <p data-i="pText" style="margin:0;color:var(--muted)"></p>
+      <div class="form">
+        <label><span data-i="pName"></span><input id="pn" type="text" autocomplete="organization"></label>
+        <label><span data-i="pType"></span><select id="pt"></select></label>
+        <label><span data-i="pPhone"></span><input id="pp" type="tel" inputmode="tel" autocomplete="tel"></label>
+        <label><span data-i="pArea"></span><input id="pa" type="text"></label>
+      </div>
+      <div class="two" style="margin-top:14px"><a class="btn wa" id="pSend" href="#partenaires" target="_blank" rel="noopener" data-track="click_partner"></a></div>
+      <p class="note" id="pNote"></p>
+    </div></div>
+  </section>
+
+  <section id="infos" class="band" style="padding-top:0">
+    <div class="wrap"><div class="panel">
+      <h2 data-i="faqTitle"></h2>
+      <div id="faq"></div>
+    </div></div>
+  </section>
+<section id="contact" class="contact" hidden><div class="wrap"><h2 id="conT"></h2><p id="conP"></p><div id="conB"></div></div></section>
+</main>
+
+<footer><div class="wrap" id="foot"></div></footer>
+
+<a class="help" id="help" href="#" target="_blank" rel="noopener" data-track="click_whatsapp" data-id="aide" hidden></a>
+
+<nav class="nav" id="nav" aria-label="Navigation"></nav>
+
+<div id="sheetHost"></div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+/* ============ CONFIG : à modifier ============ */
+const CONFIG = {
+  siteName: "Ouidah Séjour",
+  whatsappMain: "2290157301984",   // indicatif 229 + numéro à 10 chiffres (01 57 30 19 84), chiffres uniquement
+  fcfaPerEur: 655.957,         // 1 EUR = 655,957 FCFA
+  center: { lat: 6.3596, lng: 2.0851 },   // Centre historique
+  communeBounds: [[6.28, 1.97], [6.53, 2.24]],   // vue d'ensemble de la commune [[sud, ouest], [nord, est]], à ajuster si besoin
+  eventStart: "2027-01-02T00:00:00+01:00",
+  eventEnd: "2027-01-10T00:00:00+01:00",
+  plausibleDomain: ""          // ex. "ouidah-sejour.netlify.app" (laisser vide pour désactiver)
+};
+
+/* ============ DONNÉES : data/listings.json (10 fiches, source Google Maps) ============ */
+const LISTINGS = [
+  {"id":"native-hotels-ouidah","categorie":"dormir","nom":"Native Hotels Ouidah","description_fr":"Hôtel haut de gamme installé dans d'anciennes maisons coloniales rénovées, avec jardins, piscine et restaurant.","description_en":"Upscale hotel set in restored colonial houses, with gardens, a pool and a restaurant.","quartier":"Avenue de France","latitude":6.3553466,"longitude":2.0743288,"lien_maps":"https://www.google.com/maps/search/?api=1&query=6.3553466,2.0743288","prix_fcfa":null,"whatsapp":"2290145464288","telephone_affiche":"+229 01 45 46 42 88","site_web":"https://nativehotels.net/","langues":["fr"],"horaires":null,"vedette":true,"photos":[{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8WichS0ZjLxHPwAWVXHctVp0jAlRXYZY2SgezM6TiC_X2lR6x09L6EQut4mC2SDAzjhqJ5ayVQmx2lLRDp8WRHOqS_jwo41GRAqBZXBZjry8qFK4JHH1sqpOBdIXEcquuM45nq3zAALWlW4=s4800-w800-h600","credit":"Native Hotels Ouidah"},{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8Wgvz5-2XIdjPioNooVaz08hiCXYMTmh3K824AAQQub2VWJbq0SOf7cNgU53glieepeDVkoqRq-voDYkDsxp3N3atmdwBfJlVgxKFm0KzQXIIksuYvmsvc59Ny6P4FUghVq3XJEWnA_m7LBq=s4800-w800-h600","credit":"Native Hotels Ouidah"}],"partenaire_verifie":false},
+  {"id":"la-casa-del-papa","categorie":"dormir","nom":"La Casa Del Papa","description_fr":"Resort en bord de plage, à Ouidah Plage, avec vue sur l'océan, restaurant et activités nautiques. Idéal pour être proche de la côte des festivités.","description_en":"Beachfront resort at Ouidah Plage with ocean views, a restaurant and water activities. A good base close to the coast where the festivities take place.","quartier":"Ouidah Plage","latitude":6.3140053,"longitude":2.0365343,"lien_maps":"https://www.google.com/maps/search/?api=1&query=6.3140053,2.0365343","prix_fcfa":null,"whatsapp":"2290195953904","telephone_affiche":"+229 01 95 95 39 04","site_web":"https://www.casadelpapa.com/en","langues":["fr","en"],"horaires":null,"vedette":true,"photos":[{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8WilwLB1sW0UEy2c-goPmqivuTuL3lND8ROnDv4roz1aK2LbocqOYEbt9KurRtDFLO_nWi2DOBQbqZFqbVIjGtJ6kMj2xtnPiQ-UJFqMgt4Of-yEddJkAM85pEiXxwAHJQuUKUDn=s4800-w800-h600","credit":"Romaric ATROKPO"},{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8WgwXO-MXybtB-MyIjtoKK814yu3lst_q2BH8u12_pjlDkGSPhafcffoMRX5uvXqwFLpfvMkuaC4Kr7yvbkU5M80KRMXx2hef4PmxHvol-q700299BZZmUvi4qho-7A0EMP4QqcTzw=s4800-w800-h600","credit":"Ovia Reflex"}],"partenaire_verifie":false},
+  {"id":"nature-luxury-lodge","categorie":"dormir","nom":"Nature Luxury Lodge","description_fr":"Lodge calme au bord de l'eau avec piscine, cabanes et villas, sur la Route des Pêches, l'axe d'accès principal vers la plage de Ouidah.","description_en":"Quiet lodge by the water with a pool, cabins and villas, on the Route des Pêches, the main access road to Ouidah beach.","quartier":"Gandoney, Route des Pêches","latitude":6.3111116,"longitude":2.0141435,"lien_maps":"https://www.google.com/maps/search/?api=1&query=6.3111116,2.0141435","prix_fcfa":null,"whatsapp":"33788782340","telephone_affiche":"+33 7 88 78 23 40","site_web":null,"langues":["fr","en"],"horaires":null,"photos":[{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8WjA61ECRkh1TH-zxtv_-1Vb6w2uxhvKftxTKNeC9D5d8w9h92bJ4WWPV_gpxMV40yXCCUi73g2NMSR2JCjRmXtkYMErvU5ckYzYwOxLlFzKqeMyyUUR9GGl4w8YEWN42mtO11WjTw=s4800-w800-h600","credit":"SylverscreenArts"},{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8Whhx7TPC05BdPBymgQ81OwRWNi5urK99R0Ke4F-OmxnMxlYumHv1FnlsegBYLvAMIvf2RQWiGQWWfYgvnId-RqMwOegChCmiBTIfUk2D3_3OZZpNkd3qoA9VhgD1RV81FzFTVBOh99sAtTA=s4800-w800-h600","credit":"Céline A."}],"partenaire_verifie":false},
+  {"id":"residence-mga","categorie":"dormir","nom":"Résidence MGA - Hôtel","description_fr":"Hôtel bien situé près du centre de Ouidah, ouvert 24h/24, une option milieu de gamme pour explorer la ville à pied ou en moto-taxi.","description_en":"Centrally located hotel in Ouidah, open 24/7, a mid-range option to explore the town.","quartier":"RNIE1, centre","latitude":6.3693726,"longitude":2.0698662,"lien_maps":"https://www.google.com/maps/search/?api=1&query=6.3693726,2.0698662","prix_fcfa":null,"whatsapp":null,"telephone_affiche":null,"site_web":"https://www.residence-mga.com/","langues":["fr"],"horaires":"Ouvert 24h/24","h24":true,"photos":[{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8WhjGGsevC98LXYUe63DnBhXjWlOuw97tJk7KBGY7CVKplmma1i8T1FDeG9fnZs22TPRqTfL_WPIiXAd3TJZnakZRB_yBxLr0non70aKZF48-IaY9mJJ5RZtpfjk1pGxtpilZmA=s4800-w800-h600","credit":"Résidence MGA - Hôtel"},{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8WjkQybfM7thEFrDfntQp0pT4pci-jN3U_ApXfJ9nFIT99djhQgpe4wn-An3VViCgpS3t0HmzaruC_dRbv8cgixMSdKF0T_oKCETsUErFo2BDoWqeowYYDqQCGSThaqZKxffeVmLllRBTOvF=s4800-w800-h600","credit":"Résidence MGA - Hôtel"}],"partenaire_verifie":false},
+  {"id":"alozo","categorie":"manger","nom":"Alôzô","description_fr":"Restaurant avec terrasse près du Temple des Pythons, cuisine française, pâtes et plats béninois. Pratique pour déjeuner après la visite.","description_en":"Terrace restaurant near the Python Temple serving French-style dishes, pasta and Beninese options. Handy for lunch after sightseeing.","quartier":"Près du Temple des Pythons","latitude":6.361132,"longitude":2.085113,"lien_maps":"https://www.google.com/maps/search/?api=1&query=6.361132,2.085113","prix_fcfa":null,"whatsapp":"2290167580303","telephone_affiche":"+229 01 67 58 03 03","site_web":"http://www.alozo-art.com/","langues":["fr"],"horaires":"Tous les jours, 10h à 22h","ouvre":10,"ferme":22,"vedette":true,"photos":[{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8WgAZWG2-rS-4uP7D-BaCTfU0Jy-WofdtA4gGYzUgYNguT3dzpOqQGaa3BqpGycQKhYtroXFtmP-coAlwyb1Sr-vvKu93J9LKI4SscLoqw0jfxeqBTGZUwaJxx7NIUsSluYrsqgdkGCGZdRG=s4800-w800-h600","credit":"Dolile GNIMASSOU"},{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8WgcW8asqZ0TMiBkB7MQm9lptOvJbSao3_lwYZRoM59foA4OYL5-lXAuFlGnqB5dK8TYNWyLl4WJhdK4dJG3ETyJfdvnmkdh3aIJpElagy4Jrg8k4tjrPDHK-iXMdkRJ6fAq11APx47E9-o=s4800-w800-h600","credit":"Stephanie Berners"}],"partenaire_verifie":false},
+  {"id":"kole","categorie":"manger","nom":"Kolè","description_fr":"Restaurant de cuisine béninoise, propre et calme, avec une boutique d'art africain sur place. Une bonne adresse pour goûter les plats locaux.","description_en":"Beninese restaurant, clean and quiet, with an African art boutique on site. A good place to try local dishes.","quartier":"Kpassè","latitude":6.3696886,"longitude":2.08602,"lien_maps":"https://www.google.com/maps/search/?api=1&query=6.3696886,2.08602","prix_fcfa":null,"whatsapp":"2290197665640","telephone_affiche":"+229 01 97 66 56 40","site_web":null,"langues":["fr"],"horaires":"Tous les jours, 9h à 23h30","ouvre":9,"ferme":23.5,"vedette":true,"photos":[{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8Wh8sxr0rCdjHrtbHGbFM0-soMj7r-lhN-kqrtLuOHOlxArI_x_VNorzvYfaeYatw8Bf9KPVJ3iF-xOuxrwB_uJx1hoYtwreytLrIxa9rSRELiUGVXJi5UOAeGtQ_PLk4Df1cu4=s4800-w800-h600","credit":"Kolè"},{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8WhJ5T8UUA7uOqudTZ0v0GXGFRqrL4aZR5FO4lvhTKWAUA3RmSvc4-G3IFlWLOHi2GkPgWpQ5xIvW9bFbp4zqFjJCwitaGSZUi4yDg7QYHf0dcHhv6QbXrguCA63vnQWi7TWsMDmU7eoCMyn=s4800-w800-h600","credit":"Kolè"}],"partenaire_verifie":false},
+  {"id":"blue-moon-bar-grill","categorie":"manger","nom":"Blue Moon bar & grill","description_fr":"Grillades, plats béninois et bière pression dans un cadre moderne et ombragé. Ouvert tous les jours, du déjeuner à minuit.","description_en":"Grilled dishes, Beninese food and draft beer in a modern, shaded setting. Open daily from lunch until midnight.","quartier":"Gomey","latitude":6.3737864,"longitude":2.0801715,"lien_maps":"https://www.google.com/maps/search/?api=1&query=6.3737864,2.0801715","prix_fcfa":null,"whatsapp":"2290195535051","telephone_affiche":"+229 01 95 53 50 51","site_web":null,"langues":["fr"],"horaires":"Tous les jours, 12h à minuit","ouvre":12,"ferme":24,"photos":[{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8WicSS-2WxPG4latdW44eCY0B2T2Kb6AypsHBteTFGEYJJVQn6KfQwDCnIPZDaUUispjPxsYnsg-oCNeok06aIUhjy184TdeHEbrbWIaogYdfGMKifymWOyj94INHGxBrS9aAfn-2_KHpTJx=s4800-w800-h563","credit":"Blue Moon bar & grill"},{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8Wjuo4NLUem4rIbpDuofIgy8T1X3oCS5FWvyQ3JSKIcXXPga0xBtyQf5PhsiyTXdIgpQ3Q7izOqJMTbx-b__6zGPOI5NsyqymMR_eqM0epQK1jCNljafbukoU_57K5zXdNKKNow=s4800-w800-h600","credit":"Blue Moon bar & grill"}],"partenaire_verifie":false},
+  {"id":"restaurant-l-amicale","categorie":"manger","nom":"Restaurant L'Amicale","description_fr":"Restaurant économique avec un menu varié (shawarma, frites, poisson, boissons locales), pratique après les visites des sites touristiques.","description_en":"Budget-friendly restaurant with a varied menu (shawarma, fries, fish, local drinks), handy after visiting the sights.","quartier":"Atinkamey","latitude":6.3589268,"longitude":2.0864851,"lien_maps":"https://www.google.com/maps/search/?api=1&query=6.3589268,2.0864851","prix_fcfa":null,"whatsapp":"2290162085490","telephone_affiche":"+229 01 62 08 54 90","site_web":null,"langues":["fr"],"horaires":"Tous les jours, environ 10h30 à 23h30","ouvre":10.5,"ferme":23.5,"photos":[{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8Whc_NbGPEzVIevsHBg5nWvXDCih89rcHxse3tjaByxLjn5jEnkJj7LvhquRugRjK6Hrg0pLU_Wxfo1LW3NZ9LYM_fmTrR8HT9pJjaIB3hJ0rKCuAdsuxggDdtCwU8X_BvTPcX5oZA=s4800-w800-h600","credit":"Nicolas Farard"},{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8WgKKTmqPzAMObZLnfku06OgPDc5ng-elK0iDdoSVUv6gws38LQ85cYvSRcvZpCtkLnwbnwyfauTuKc2S_8NPHf1uWqUtloD0Ao1Vf_UDaOyW5MNO1c70OJisEDAGWfxTmtCaMqqt3wnsus=s4800-w800-h600","credit":"Restaurant L'Amicale"}],"partenaire_verifie":false},
+  {"id":"temple-des-pythons","categorie":"visiter","nom":"Temple des Pythons","description_fr":"Site incontournable de Ouidah : un temple où des pythons sont vénérés et soignés. Visite guidée possible, y compris avec un guide anglophone. Compter environ 15 à 30 minutes.","description_en":"A must-see in Ouidah: a temple where pythons are venerated and cared for. Guided visits are available, including English-speaking guides. Allow about 15 to 30 minutes.","quartier":"Centre historique","latitude":6.3595647,"longitude":2.0851368,"lien_maps":"https://www.google.com/maps/search/?api=1&query=6.3595647,2.0851368","prix_fcfa":null,"whatsapp":null,"telephone_affiche":null,"site_web":null,"langues":["fr","en"],"horaires":"Tous les jours, 8h à 19h (à confirmer)","ouvre":8,"ferme":19,"vedette":true,"photos":[{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8WgJj7vNvUnGy371wGEJOvskF0wsPvNAFiLLhDHZw_vyJuZIJHQqTyhM5sMIb02i35ToSWLS5Fwe30gQ3H9Jx83jg-CeA0zF00YKJLA-Yzbq7yVloU975uOtHhQfxy3f_oDmR4mDvIEMGXpH=s4800-w800-h600","credit":"Kelvin Uveki"},{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8WhV4pRPFbS4D8k47F7I3poDIizLZvdKGQExbMPgGn2ePg87s5BjEDmxRorLuyXrQupYlxeRDeWZHsz1rDYwsCeWnzwxx8lnsQmKwxkU10jWNcP2AF5tpNvGwM90kxp4A8maU0je=s4800-w800-h600","credit":"Mamadou Ba SANE"}],"partenaire_verifie":false},
+  {"id":"porte-du-non-retour","categorie":"visiter","nom":"Porte du Non-Retour","description_fr":"Monument majeur de la mémoire de la traite négrière, au bout de la Route des Esclaves. On peut parcourir à pied la route rénovée d'environ 4 km pour une visite plus forte.","description_en":"Major memorial to the slave trade at the end of the Route des Esclaves. Visitors can walk the renovated road of about 4 km for a more meaningful visit.","quartier":"Bord de mer, Route des Esclaves","latitude":6.3241175,"longitude":2.0891465,"lien_maps":"https://www.google.com/maps/search/?api=1&query=6.3241175,2.0891465","prix_fcfa":null,"whatsapp":null,"telephone_affiche":null,"site_web":null,"langues":["fr","en"],"horaires":null,"vedette":true,"photos":[{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8WjmrtfQCfFUl-r19AX4VxNG80fFsZOT672I3QJ6Y-IYiEWfItCa5_wjgVyMGslZL4DRbn1dVVysProkRfSayyvnlHrPjtdNxtgLExQ1VBR_CI4abJ2kyxfJWWK86wdbqMQveSJkbLdXHBzH=s4800-w800-h600","credit":"NDK"},{"url":"https://lh3.googleusercontent.com/grass-cs/AL4_8Wh1tCzGmP9mVJRIUXcw79L1QKRh26t_20Q48WsiywlCKpGzMlZ66e1cko_O10a76HWUzFB0ObuWAof2bmK0O2z116AG_VDAyBCpM_D_SPOO_xgrkr5meB_peagd4G8CiLHvUE_fDwe6Yfj6=s4800-w800-h600","credit":"Alexandre Hounsounou"}],"partenaire_verifie":false},
+  {"id":"foret-sacree-de-kpasse","categorie":"visiter","nom":"Forêt sacrée de Kpassè","description_fr":"La forêt sacrée la plus connue et la plus accessible aux visiteurs : grands arbres centenaires et statues de divinités vodun, dont des œuvres de l'artiste béninois Cyprien Tokoudagba. Des travaux d'aménagement sont signalés, à confirmer avant de venir.","description_en":"The best-known and most accessible sacred forest for visitors: century-old trees and statues of Vodun deities, including works by Beninese artist Cyprien Tokoudagba. Visitors mention ongoing works, so check before going.","quartier":"Kpassè","latitude":6.3653416,"longitude":2.0958514,"lien_maps":"https://www.google.com/maps/search/?api=1&query=6.3653416,2.0958514","prix_fcfa":null,"whatsapp":null,"telephone_affiche":null,"site_web":null,"langues":["fr","en"],"horaires":null,"photos":[],"partenaire_verifie":false},
+  {"id":"basilique-de-ouidah","categorie":"visiter","nom":"Basilique de l'Immaculée Conception","description_fr":"Église catholique construite au début des années 1900, présentée par des visiteurs comme l'une des plus anciennes du Bénin. Elle se trouve juste en face du Temple des Pythons.","description_en":"Catholic church built in the early 1900s, described by visitors as one of the oldest in Benin. It stands right across from the Temple of Pythons.","quartier":"Centre historique","latitude":6.3605601,"longitude":2.0849035,"lien_maps":"https://www.google.com/maps/search/?api=1&query=6.3605601,2.0849035","prix_fcfa":null,"whatsapp":null,"telephone_affiche":"+229 01 52 55 55 38","site_web":null,"langues":["fr"],"horaires":null,"photos":[],"partenaire_verifie":false},
+  {"id":"place-chacha","categorie":"visiter","nom":"Place aux enchères (place Chacha)","description_fr":"Ancienne place des ventes d'esclaves, au début de la Route des Esclaves. Lieu de mémoire chargé d'émotion, avec des explications sur place. Entrée annoncée gratuite par des visiteurs et travaux de rénovation signalés : à confirmer.","description_en":"Former slave auction square at the start of the Route des Esclaves. A moving place of remembrance with explanations on site. Visitors report free entry and ongoing renovation works: please check.","quartier":"Centre historique","latitude":6.3584067,"longitude":2.0859508,"lien_maps":"https://www.google.com/maps/search/?api=1&query=6.3584067,2.0859508","prix_fcfa":null,"whatsapp":null,"telephone_affiche":"+229 01 66 01 53 49","site_web":null,"langues":["fr"],"horaires":null,"photos":[],"partenaire_verifie":false},
+  {"id":"arene-de-ouidah","categorie":"visiter","nom":"L'Arène des Vodun Days","description_fr":"Grande scène du festival, face à l'océan, sur le littoral de Ouidah. Elle accueille les grands spectacles des Vodun Days, à côté du Village des festivités. Position approximative : programme et accès à confirmer auprès des organisateurs.","description_en":"The festival's main stage, facing the ocean on the Ouidah coast. It hosts the major Vodun Days shows, next to the Festival Village. Approximate position: programme and access to be confirmed with the organisers.","quartier":"Littoral de Ouidah","latitude":6.3150,"longitude":2.0400,"lien_maps":"https://www.google.com/maps/search/?api=1&query=Ar%C3%A8ne+Vodun+Days+Ouidah","prix_fcfa":null,"whatsapp":null,"telephone_affiche":null,"site_web":null,"langues":["fr","en"],"horaires":null,"vedette":false,"photos":[],"partenaire_verifie":false},
+  {"id":"fort-francais-ouidah","categorie":"visiter","nom":"Fort Français de Ouidah","description_fr":"Ancien fort devenu musée, près du centre, avec un point d'information touristique. Des visiteurs signalent des travaux de reconstruction : à confirmer avant de venir.","description_en":"Former fort turned museum, close to the centre, with a tourist information point. Visitors mention reconstruction works: please check before going.","quartier":"Centre historique","latitude":6.3594619,"longitude":2.0818563,"lien_maps":"https://www.google.com/maps/search/?api=1&query=6.3594619,2.0818563","prix_fcfa":null,"whatsapp":null,"telephone_affiche":"+229 01 65 04 00 57","site_web":null,"langues":["fr"],"horaires":null,"photos":[],"partenaire_verifie":false}
+];
+
+/* Photos fournies : fichiers images/{id}-{n}.jpg (nombre de photos par fiche) */
+const LOCAL_PHOTOS={"residence-mga":1,"foret-sacree-de-kpasse":1,"basilique-de-ouidah":1,"place-chacha":1,"fort-francais-ouidah":1,"native-hotels-ouidah":1,"la-casa-del-papa":1,"nature-luxury-lodge":1,"alozo":2,"kole":1,"blue-moon-bar-grill":1,"restaurant-l-amicale":1,"temple-des-pythons":1,"porte-du-non-retour":1,"arene-de-ouidah":1};
+LISTINGS.forEach(it=>{const n=LOCAL_PHOTOS[it.id];if(n)it.photos=Array.from({length:n},(_,i)=>({url:`images/${it.id}-${i+1}.jpg`,credit:""}))});
+
+/* ============ TEXTES ============ */
+const CATS = {dormir:{fr:"Dormir",en:"Stay",kw:"hotel hôtel dormir chambre lodge resort sleep stay villa"},manger:{fr:"Manger",en:"Eat",kw:"restaurant manger resto bar grill food eat boire"},visiter:{fr:"Visiter",en:"Visit",kw:"visiter temple plage histoire site monument musee visit tourisme pythons"}};
+const I = {
+fr:{eyebrow:"Vodun Days · 2 au 9 janvier 2027",h1:"Dormir, manger, visiter à <em>Ouidah</em>",sub:"Adresses sélectionnées pour les Vodun Days. Vous choisissez, puis vous écrivez directement à l'établissement sur WhatsApp.",
+ searchPH:"Hôtel, restaurant, temple, plage…",iDormir:"Je cherche où dormir",iManger:"J'ai faim",iVisiter:"Je veux visiter",
+ trust:["Contact direct par WhatsApp","Prix en FCFA et en euros","Adresses sélectionnées pour les Vodun Days"],
+ tabAll:"Tout",fNear:"Moins de 5 km",fOpen:"Ouvert maintenant",fEn:"Anglais parlé",sort:"Tri",sDist:"Proximité",sName:"Nom",vList:"Liste",vMap:"Plan",
+ sel:"Sélection du moment",allAddr:"Toutes les adresses",seeAll:n=>`Voir les ${n} adresses`,nRes:n=>`${n} adresse${n>1?"s":""}`,
+ none:"Aucune adresse ne correspond à votre recherche.",clear:"Effacer la recherche et les filtres",askTeam:"Écrire à notre équipe sur WhatsApp",
+ wa:"WhatsApp",waFull:"Contacter sur WhatsApp",route:"Itinéraire",site:"Voir le site officiel",askInfo:"Demander des infos à notre équipe",seeMap:"Voir sur la carte",
+ priceOn:"Tarif sur demande",askPrice:"Demander le tarif",from:"à partir de",km:d=>`${d} km du centre historique`,verified:"Vérifié",open:"Ouvert",
+ hours:"Horaires",price:"Tarif",lang:"Langues",tel:"Téléphone",quartier:"Quartier",dist:"Distance",share:"Partager sur WhatsApp",nearby:"Autres adresses proches",close:"Fermer",
+ prev:"Précédent",next:"Suivant",help:"Aidez-moi à choisir",
+ planNote:"Plan schématique : distances à vol d'oiseau, sans routes. Touchez un repère.",centre:"Centre historique",
+ days:"jours",hrs:"heures",min:"min",live:"Les Vodun Days sont en cours à Ouidah",over:"Rendez-vous à la prochaine édition",
+ pTitle:"Vous tenez un hôtel, un restaurant ou vous êtes guide ?",pText:"L'inscription est gratuite. Nous ne prenons une commission que sur les clients que nous vous envoyons.",pName:"Nom de l'établissement",pType:"Type",pPhone:"Téléphone WhatsApp",pArea:"Quartier",pSend:"Envoyer sur WhatsApp",
+ pTypes:["Hôtel / hébergement","Restaurant / bar","Guide touristique","Transport","Autre"],pNoMain:"Le numéro WhatsApp du site n'est pas encore renseigné.",pNote:"Le bouton ouvre WhatsApp avec un message prérempli. Vous devez ensuite l'envoyer vous-même.",
+ faqTitle:"Infos pratiques",
+ faq:[["Quand ont lieu les Vodun Days ?","La 4e édition se tient du samedi 2 au samedi 9 janvier 2027 à Ouidah, sur huit jours. Le programme détaillé et les jours fériés sont à confirmer sur le site officiel des Vodun Days."],
+  ["Comment venir de Cotonou ?","Ouidah se trouve à environ 40 km de Cotonou par la route. Pendant l'événement, la circulation peut être régulée : les accès, parkings et navettes sont à confirmer sur le site officiel des Vodun Days."],
+  ["Faut-il réserver à l'avance ?","Nous le conseillons pour dormir : huit jours de festivités attirent beaucoup de monde. Écrivez dès maintenant à l'établissement sur WhatsApp et demandez les tarifs et disponibilités."],
+  ["Comment se déplacer à Ouidah ?","Les distances de ce site sont à vol d'oiseau depuis le centre historique. Les moyens de transport sur place et les règles de circulation sont à confirmer sur le site officiel des Vodun Days."],
+  ["Faut-il un billet pour les Vodun Days ?","La billetterie est à confirmer sur le site officiel des Vodun Days."],
+  ["Comment réserver ?","Ouidah Séjour ne prend aucun paiement. Vous écrivez à l'établissement sur WhatsApp, vous convenez des dates et du tarif avec lui, puis vous confirmez directement avec lui."],
+  ["Les prix sont-ils affichés ?","Pas encore : les tarifs peuvent changer pendant l'événement. Chaque fiche a un bouton pour demander le tarif à l'établissement."],
+  ["Les informations sont-elles à jour ?","Elles viennent de sources publiques (Google Maps, presse). Les horaires et les disponibilités sont à confirmer auprès de chaque établissement."],
+  ["Qui êtes-vous ?","Un site indépendant, créé au Bénin pour aider les visiteurs des Vodun Days à s'organiser. Nous ne sommes pas liés aux organisateurs officiels."]],
+ foot:"<b>Ouidah Séjour</b> est un site indépendant, non affilié aux organisateurs officiels des Vodun Days. Informations issues de sources publiques, à confirmer auprès des établissements.",
+ nav:["Accueil","Dormir","Manger","Visiter","Plan"],
+ msg:(n,id)=>`Bonjour, je vous contacte via Ouidah Séjour pour ${n}. Dates : … Nombre de personnes : … Code : OS-${id}`,
+ msgAsk:n=>`Bonjour, je souhaite des informations sur ${n} (tarifs et disponibilités). Dates : … Nombre de personnes : …`,
+ msgHelp:"Bonjour, j'aimerais de l'aide pour choisir où dormir, manger ou visiter à Ouidah pendant les Vodun Days. Dates : … Nombre de personnes : …",
+ msgShare:(n,u)=>`${n} à Ouidah, pour les Vodun Days : ${u}`,
+ msgPartner:(a,b,c,d)=>`Bonjour, je souhaite devenir partenaire de Ouidah Séjour. Établissement : ${a}. Type : ${b}. Téléphone : ${c}. Quartier : ${d}.`},
+en:{eyebrow:"Vodun Days · 2–9 January 2027",h1:"Stay, eat, visit in <em>Ouidah</em>",sub:"Places selected for the Vodun Days. You choose, then message the venue directly on WhatsApp.",
+ searchPH:"Hotel, restaurant, temple, beach…",iDormir:"I need a place to stay",iManger:"I'm hungry",iVisiter:"I want to sightsee",
+ trust:["Direct contact on WhatsApp","Prices in FCFA and euros","Places selected for the Vodun Days"],
+ tabAll:"All",fNear:"Under 5 km",fOpen:"Open now",fEn:"English spoken",sort:"Sort",sDist:"Distance",sName:"Name",vList:"List",vMap:"Map",
+ sel:"Picks of the moment",allAddr:"All places",seeAll:n=>`See all ${n} places`,nRes:n=>`${n} place${n>1?"s":""}`,
+ none:"No place matches your search.",clear:"Clear search and filters",askTeam:"Message our team on WhatsApp",
+ wa:"WhatsApp",waFull:"Contact on WhatsApp",route:"Directions",site:"Visit official website",askInfo:"Ask our team for info",seeMap:"See on map",
+ priceOn:"Price on request",askPrice:"Ask for the price",from:"from",km:d=>`${d} km from the historic centre`,verified:"Verified",open:"Open",
+ hours:"Opening hours",price:"Price",lang:"Languages",tel:"Phone",quartier:"Area",dist:"Distance",share:"Share on WhatsApp",nearby:"Other places nearby",close:"Close",
+ prev:"Previous",next:"Next",help:"Help me choose",
+ planNote:"Schematic map: straight-line distances, no roads. Tap a marker.",centre:"Historic centre",
+ days:"days",hrs:"hours",min:"min",live:"The Vodun Days are on in Ouidah",over:"See you at the next edition",
+ pTitle:"Do you run a hotel, a restaurant, or work as a guide?",pText:"Listing is free. We only take a commission on the customers we send you.",pName:"Business name",pType:"Type",pPhone:"WhatsApp phone",pArea:"Area",pSend:"Send on WhatsApp",
+ pTypes:["Hotel / lodging","Restaurant / bar","Tour guide","Transport","Other"],pNoMain:"The site's WhatsApp number has not been set yet.",pNote:"The button opens WhatsApp with a prefilled message. You then have to send it yourself.",
+ faqTitle:"Practical info",
+ faq:[["When are the Vodun Days?","The 4th edition runs from Saturday 2 to Saturday 9 January 2027 in Ouidah, over eight days. The detailed programme and public holidays are to be confirmed on the official Vodun Days website."],
+  ["How do I get there from Cotonou?","Ouidah is about 40 km from Cotonou by road. Traffic may be regulated during the event: access, parking and shuttles are to be confirmed on the official Vodun Days website."],
+  ["Should I book in advance?","We recommend it for accommodation: eight days of festivities draw a crowd. Message the venue on WhatsApp now and ask for prices and availability."],
+  ["How do I get around Ouidah?","Distances on this site are straight-line from the historic centre. Local transport and traffic rules are to be confirmed on the official Vodun Days website."],
+  ["Do I need a ticket for the Vodun Days?","Ticketing is to be confirmed on the official Vodun Days website."],
+  ["How do I book?","Ouidah Séjour takes no payment. You message the venue on WhatsApp, agree dates and price with them, then confirm directly with them."],
+  ["Are prices shown?","Not yet: rates can change during the event. Each listing has a button to ask the venue for its price."],
+  ["Is the information up to date?","It comes from public sources (Google Maps, press). Opening hours and availability should be confirmed with each venue."],
+  ["Who are you?","An independent site made in Benin to help Vodun Days visitors plan their stay. We are not linked to the official organisers."]],
+ foot:"<b>Ouidah Séjour</b> is an independent site, not affiliated with the official organisers of the Vodun Days. Information comes from public sources and should be confirmed with each venue.",
+ nav:["Home","Stay","Eat","Visit","Map"],
+ msg:(n,id)=>`Hello, I'm contacting you via Ouidah Séjour about ${n}. Dates: … Number of people: … Code: OS-${id}`,
+ msgAsk:n=>`Hello, I'd like information about ${n} (prices and availability). Dates: … Number of people: …`,
+ msgHelp:"Hello, I'd like help choosing where to stay, eat or visit in Ouidah during the Vodun Days. Dates: … Number of people: …",
+ msgShare:(n,u)=>`${n} in Ouidah, for the Vodun Days: ${u}`,
+ msgPartner:(a,b,c,d)=>`Hello, I'd like to become a Ouidah Séjour partner. Business: ${a}. Type: ${b}. Phone: ${c}. Area: ${d}.`}
+};
+
+/* ============ OUTILS ============ */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+function hav(a,b,c,d){const R=6371,r=Math.PI/180,x=Math.sin((c-a)*r/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin((d-b)*r/2)**2;return 2*R*Math.asin(Math.sqrt(x))}
+LISTINGS.forEach(it=>{it.km=hav(CONFIG.center.lat,CONFIG.center.lng,it.latitude,it.longitude)});
+const byId=id=>LISTINGS.find(x=>x.id===id);
+const ICON={
+  dormir:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18V7M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.6"/></svg>',
+  manger:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8M4 3v5a3 3 0 0 0 6 0V3M7 11v10M17 21V3c-2.5 1.5-3.5 4-3.5 7.5V14H17"/></svg>',
+  visiter:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
+  wa:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.9 7L4 20l1.5-4A8 8 0 1 1 20 11.5z"/><path d="M9 9c.3 2.2 2.3 4.2 4.6 4.6l1.2-1.1-1.8-1-.8.6a3 3 0 0 1-1.5-1.5l.6-.8-1-1.8z"/></svg>',
+  route:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg>',
+  share:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 10.8l7.6-3.6M8.2 13.2l7.6 3.6"/></svg>',
+  home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/></svg>',
+  map:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>',
+  x:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+  l:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
+  r:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>'
+};
+const S={lang:store.get("os_lang")||((navigator.language||"fr").toLowerCase().startsWith("en")?"en":"fr"),cur:store.get("os_cur")||"FCFA",
+  cat:"all",q:"",near:false,open:false,en:false,sort:"dist",view:"list",showAll:false,sel:null};
+const T=()=>I[S.lang];
+const HAS_PRICE=LISTINGS.some(x=>x.prix_fcfa!=null);
+const catName=c=>CATS[c][S.lang];
+const desc=it=>S.lang==="en"?it.description_en:it.description_fr;
+const fmtKm=k=>k.toLocaleString(S.lang==="en"?"en-GB":"fr-FR",{minimumFractionDigits:1,maximumFractionDigits:1});
+const money=f=>S.cur==="EUR"?Math.round(f/CONFIG.fcfaPerEur).toLocaleString("fr-FR")+" €":f.toLocaleString("fr-FR")+" FCFA";
+const waLink=(num,text)=>`https://wa.me/${num}?text=${encodeURIComponent(text)}`;
+const mainWa=text=>CONFIG.whatsappMain?waLink(CONFIG.whatsappMain,text):"";
+function track(name,props){try{if(window.plausible)window.plausible(name,{props:props||{}})}catch(e){}}
+function nowH(){const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Africa/Porto-Novo",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date());return (+p.find(x=>x.type==="hour").value%24)+(+p.find(x=>x.type==="minute").value)/60}
+function isOpen(it){if(it.h24)return true;if(it.ouvre==null)return null;const n=nowH();return it.ouvre<=it.ferme?(n>=it.ouvre&&n<it.ferme):(n>=it.ouvre||n<it.ferme)}
+function toast(msg){const t=$("#toast");t.textContent=msg;t.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>{t.hidden=true},2600)}
+
+/* Lien d'action principal d'une fiche */
+function cta(it){
+  const t=T();
+  if(it.whatsapp)return{href:waLink(it.whatsapp,t.msg(it.nom,it.id)),label:t.waFull,short:t.wa,ev:"click_whatsapp",wa:true};
+  if(it.site_web)return{href:it.site_web,label:t.site,short:t.site,ev:"click_site",wa:false};
+  const m=mainWa(t.msgAsk(it.nom));
+  if(m)return{href:m,label:t.askInfo,short:t.askInfo,ev:"click_whatsapp",wa:true};
+  return{href:it.lien_maps,label:t.seeMap,short:t.seeMap,ev:"click_itineraire",wa:false};
+}
+
+/* ============ PHOTO + REPLI ============ */
+function photo(it,i,withCat){
+  const p=it.photos&&it.photos[i];
+  const img=imgTag(it,i);
+  return `<div class="ph cat-${it.categorie}"><div class="fb">${ICON[it.categorie]}<b>${esc(it.nom)}</b></div>${img}${withCat?`<span class="tag" style="--cc:var(--c-${it.categorie})"><i></i>${esc(catName(it.categorie))}</span>`:""}</div>${p&&p.credit?`<div class="credit">Photo : ${esc(p.credit)}</div>`:""}`;
+}
+/* Photos : on cherche d'abord le fichier local images/{id}-1.jpg, puis l'URL distante, puis le visuel de repli */
+function imgTag(it,i){const p=it.photos&&it.photos[i];return `<img src="images/${esc(it.id)}-${i+1}.jpg" data-alt="${p&&!/^images\//.test(p.url)?esc(p.url):""}" alt="${esc(it.nom)}" loading="lazy" referrerpolicy="no-referrer" width="800" height="600">`}
+document.addEventListener("error",e=>{const el=e.target;if(!(el&&el.tagName==="IMG"&&el.closest(".ph")))return;
+  if(el.dataset.alt){const a=el.dataset.alt;el.dataset.alt="";el.src=a;return}
+  el.closest(".ph").classList.add("nofoto");el.remove()},true);
+document.addEventListener("load",e=>{const el=e.target;if(el&&el.tagName==="IMG"&&/googleusercontent/.test(el.currentSrc||el.src)){const ph=el.closest(".ph"),c=ph&&ph.nextElementSibling;if(c&&c.classList.contains("credit"))c.style.display="block"}},true);
+
+/* ============ CARTES ============ */
+function card(it){
+  const t=T(),c=cta(it),o=isOpen(it);
+  return `<article class="card cat-${it.categorie}">
+   <a class="open" href="#fiche-${esc(it.id)}" aria-label="${esc(it.nom)}">
+    <div class="ph cat-${it.categorie}" style="aspect-ratio:16/10"><div class="fb">${ICON[it.categorie]}<b>${esc(it.nom)}</b></div>${imgTag(it,0)}<span class="tag" style="--cc:var(--c-${it.categorie})"><i></i>${esc(catName(it.categorie))}</span></div>
+    <div class="cbody"><h3>${esc(it.nom)}${it.partenaire_verifie?`<span class="vf">${t.verified}</span>`:""}</h3>
+     <div class="meta"><span>${esc(it.quartier)}</span><span>${t.km(fmtKm(it.km))}</span>${o?`<span class="ok">● ${t.open}</span>`:""}</div>
+     <div class="price">${it.prix_fcfa!=null?`${t.from} ${money(it.prix_fcfa)}`:t.priceOn}</div></div>
+   </a>
+   <div class="acts">
+    <a class="btn ${c.wa?"wa":"alt"}" href="${esc(c.href)}" target="_blank" rel="noopener" data-track="${c.ev}" data-id="${esc(it.id)}">${c.wa?ICON.wa:""}${esc(c.short)}</a>
+    <a class="btn alt" href="${esc(it.lien_maps)}" target="_blank" rel="noopener" data-track="click_itineraire" data-id="${esc(it.id)}">${ICON.route}${t.route}</a>
+   </div></article>`;
+}
+
+/* ============ FILTRES ============ */
+function filtered(){
+  const q=norm(S.q).trim();
+  let a=LISTINGS.filter(it=>{
+    if(S.cat!=="all"&&it.categorie!==S.cat)return false;
+    if(S.near&&it.km>5)return false;
+    if(S.open&&isOpen(it)!==true)return false;
+    if(S.en&&!(it.langues||[]).includes("en"))return false;
+    if(q){const h=norm([it.nom,it.quartier,CATS[it.categorie].fr,CATS[it.categorie].en,CATS[it.categorie].kw,it.description_fr,it.description_en].join(" "));
+      return q.split(/\s+/).every(w=>h.includes(w))}
+    return true});
+  a.sort(S.sort==="name"?(x,y)=>x.nom.localeCompare(y.nom,"fr"):(x,y)=>x.km-y.km);
+  return a;
+}
+
+/* ============ RENDU DES RÉSULTATS ============ */
+function renderResults(){
+  const t=T(),list=filtered();
+  const plain=S.cat==="all"&&!S.q.trim()&&!S.near&&!S.open&&!S.en;
+  const feat=plain&&!S.showAll&&S.view==="list";
+  let html="";
+  if(S.view==="map"){
+    html=`<div class="head"><h2>${t.vMap}</h2><span class="count-n">${t.nRes(list.length)}</span></div>${list.length?'<div id="mapA"></div>':emptyHTML()}`;
+  }else if(feat){
+    const f=LISTINGS.filter(x=>x.vedette).sort((a,b)=>a.km-b.km);
+    html=`<div class="head"><h2>${t.sel}</h2><span class="count-n">${t.nRes(f.length)}</span></div><div class="grid">${f.map(card).join("")}</div>
+    <div class="more"><button type="button" class="btn" id="seeAll">${t.seeAll(LISTINGS.length)}</button></div>`;
+  }else{
+    html=`<div class="head"><h2>${S.cat==="all"?t.allAddr:catName(S.cat)}</h2><span class="count-n">${t.nRes(list.length)}</span></div>${list.length?`<div class="grid">${list.map(card).join("")}</div>`:emptyHTML()}`;
+  }
+  $("#out").innerHTML=html;
+  if(MAPA){MAPA.destroy();MAPA=null}
+  if(S.view==="map"&&list.length&&$("#mapA"))MAPA=createMap($("#mapA"),()=>filtered());
+}
+function emptyHTML(){const t=T(),m=mainWa(t.msgHelp);return `<div class="empty"><p style="margin:0 0 14px">${t.none}</p><div class="two" style="justify-content:center"><button type="button" class="btn" id="clr">${t.clear}</button>${m?`<a class="btn wa" href="${esc(m)}" target="_blank" rel="noopener" data-track="click_whatsapp" data-id="aide">${ICON.wa}${t.askTeam}</a>`:""}</div></div>`}
+
+/* ============ CONTROLES ============ */
+function renderControls(){
+  const t=T();
+  $("#tabs").innerHTML=["all","dormir","manger","visiter"].map(c=>`<button type="button" class="tab" data-cat="${c}" aria-pressed="${S.cat===c}">${c==="all"?t.tabAll:catName(c)}</button>`).join("");
+  $("#chips").innerHTML=[["near",t.fNear],["open",t.fOpen],["en",t.fEn]].map(([k,l])=>`<button type="button" class="chip" data-f="${k}" aria-pressed="${S[k]}">${l}</button>`).join("");
+  $("#sortLbl").textContent=t.sort;
+  $("#sort").innerHTML=`<option value="dist"${S.sort==="dist"?" selected":""}>${t.sDist}</option><option value="name"${S.sort==="name"?" selected":""}>${t.sName}</option>`;
+  const vb=$("#viewSeg").querySelectorAll("button");vb[0].textContent=t.vList;vb[1].textContent=t.vMap;
+  vb.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===S.view)));
+  const nav=$("#nav");const cats=["home","dormir","manger","visiter","map"];
+  nav.innerHTML=cats.map((c,i)=>`<button type="button" data-nav="${c}" ${(c==="home"&&S.cat==="all"&&S.view==="list")||(c===S.cat&&S.view==="list")||(c==="map"&&S.view==="map")?'aria-current="true"':""}>${c==="home"?ICON.home:c==="map"?ICON.map:ICON[c]}<span>${t.nav[i]}</span></button>`).join("");
+}
+function renderStatic(){
+  const t=T();
+  document.documentElement.lang=S.lang;
+  $("#brandName").textContent=CONFIG.siteName;
+  document.querySelectorAll("[data-i]").forEach(el=>{const v=t[el.dataset.i];if(typeof v==="string")el.textContent=v});
+  $("#h1").innerHTML=t.h1;
+  $("#q").placeholder=t.searchPH;$("#q").setAttribute("aria-label",t.searchPH);
+  $("#trust").innerHTML=t.trust.map(x=>`<span>${esc(x)}</span>`).join("");
+  $("#pt").innerHTML=t.pTypes.map(x=>`<option>${esc(x)}</option>`).join("");
+  $("#pSend").innerHTML=ICON.wa+esc(t.pSend);$("#pNote").textContent=t.pNote;
+  $("#faq").innerHTML=t.faq.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
+  $("#foot").innerHTML=t.foot;
+  document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===S.lang)));
+  document.querySelectorAll("[data-cur]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.cur===S.cur)));
+  $("#curSeg").hidden=!HAS_PRICE;
+  const h=$("#help"),m=mainWa(t.msgHelp);
+  if(m){h.hidden=false;h.href=m;h.innerHTML=ICON.wa+esc(t.help)}else h.hidden=true;
+  updatePartner();renderExtra();mountCommune();tick();
+}
+function renderAll(){renderStatic();renderControls();renderResults();if(currentSheetId())renderSheet()}
+
+/* ============ COMPTE À REBOURS ============ */
+function tick(){
+  const t=T(),el=$("#count"),now=Date.now(),s=new Date(CONFIG.eventStart).getTime(),e=new Date(CONFIG.eventEnd).getTime();
+  if(now>=e){el.innerHTML=`<div class="msg">${t.over}</div>`;return}
+  if(now>=s){el.innerHTML=`<div class="msg">${t.live}</div>`;return}
+  const ms=s-now,d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
+  el.innerHTML=`<div><b>${d}</b><span>${t.days}</span></div><div><b>${h}</b><span>${t.hrs}</span></div><div><b>${m}</b><span>${t.min}</span></div>`;
+}
+
+/* ============ PARTENAIRES ============ */
+function updatePartner(){
+  const t=T(),a=$("#pSend");
+  const txt=t.msgPartner($("#pn").value||"…",$("#pt").value||"…",$("#pp").value||"…",$("#pa").value||"…");
+  const m=mainWa(txt);
+  if(m){a.href=m;a.removeAttribute("aria-disabled");a.style.opacity=1}else{a.href="#partenaires";a.setAttribute("aria-disabled","true");a.style.opacity=.6}
+}
+
+/* ============ FICHE DÉTAILLÉE ============ */
+const currentSheetId=()=>{const h=location.hash.slice(1);return h.startsWith("fiche-")?h.slice(6):null};
+function renderSheet(){
+  const id=currentSheetId(),it=id&&byId(id),host=$("#sheetHost");
+  if(!it){host.innerHTML="";document.body.style.overflow="";return}
+  const t=T(),c=cta(it),o=isOpen(it);
+  const near=LISTINGS.filter(x=>x.id!==it.id).map(x=>({x,d:hav(it.latitude,it.longitude,x.latitude,x.longitude)})).sort((a,b)=>a.d-b.d).slice(0,3).map(z=>z.x);
+  const slides=(it.photos&&it.photos.length?it.photos:[null]).map((p,i)=>`<div class="slide">${photo(it,i,false)}</div>`).join("");
+  const many=it.photos&&it.photos.length>1;
+  const pageUrl=location.href.split("#")[0];
+  const shareHref=waLink("",t.msgShare(it.nom,pageUrl+"#fiche-"+it.id)).replace("wa.me//","wa.me/");
+  const waze=`https://waze.com/ul?ll=${it.latitude},${it.longitude}&navigate=yes`;
+  const priceBlock=it.prix_fcfa!=null?`${t.from} ${money(it.prix_fcfa)}`:t.priceOn;
+  const askPrice=it.prix_fcfa==null?(it.whatsapp?waLink(it.whatsapp,t.msgAsk(it.nom)):mainWa(t.msgAsk(it.nom))):"";
+  host.innerHTML=`<div class="sheet" role="dialog" aria-modal="true" aria-label="${esc(it.nom)}"><div class="in cat-${it.categorie}">
+   <div class="stop"><button type="button" id="sClose">${ICON.x}${t.close}</button><span style="font-weight:700">${esc(catName(it.categorie))}</span></div>
+   <div class="gal"><div class="rail" id="rail" tabindex="0">${slides}</div>${many?`<button type="button" class="gnav l" data-gal="-1" aria-label="${t.prev}">${ICON.l}</button><button type="button" class="gnav r" data-gal="1" aria-label="${t.next}">${ICON.r}</button>`:""}</div>
+   <div class="sb">
+    <div><h2>${esc(it.nom)}${it.partenaire_verifie?`<span class="vf">${t.verified}</span>`:""}</h2>
+     <div class="meta" style="font-size:.95rem"><span>${esc(it.quartier)}</span><span>${t.km(fmtKm(it.km))}</span>${o?`<span class="ok">● ${t.open}</span>`:""}</div></div>
+    <p style="margin:0">${esc(desc(it))}</p>
+    <dl class="kv" style="margin:0">
+     <div><dt>${t.price}</dt><dd>${esc(priceBlock)}</dd></div>
+     ${it.horaires?`<div><dt>${t.hours}</dt><dd>${esc(it.horaires)}</dd></div>`:""}
+     <div><dt>${t.lang}</dt><dd>${(it.langues||[]).map(l=>l==="en"?"English":"Français").join(", ")}</dd></div>
+     ${it.telephone_affiche?`<div><dt>${t.tel}</dt><dd>${esc(it.telephone_affiche)}</dd></div>`:""}
+    </dl>
+    <div class="two">
+     <a class="btn alt" href="${esc(it.lien_maps)}" target="_blank" rel="noopener" data-track="click_itineraire" data-id="${esc(it.id)}">${ICON.route}${t.route} (Google Maps)</a>
+     <a class="btn alt" href="${esc(waze)}" target="_blank" rel="noopener" data-track="click_itineraire" data-id="${esc(it.id)}">${ICON.route}Waze</a>
+    </div>
+    <div class="two">
+     ${askPrice?`<a class="btn alt" href="${esc(askPrice)}" target="_blank" rel="noopener" data-track="click_whatsapp" data-id="${esc(it.id)}">${t.askPrice}</a>`:""}
+     <a class="btn alt" href="${esc(shareHref)}" target="_blank" rel="noopener" data-track="share_whatsapp" data-id="${esc(it.id)}">${ICON.share}${t.share}</a>
+    </div>
+    <div><h3 style="font-size:1.25rem;margin-bottom:12px">${t.nearby}</h3><div class="grid">${near.map(card).join("")}</div></div>
+   </div>
+   <div class="cta"><a class="btn big ${c.wa?"wa":""}" href="${esc(c.href)}" target="_blank" rel="noopener" data-track="${c.ev}" data-id="${esc(it.id)}">${c.wa?ICON.wa:""}${esc(c.label)}</a></div>
+  </div></div>`;
+  document.body.style.overflow="hidden";
+  const sh=host.querySelector(".sheet");sh.scrollTop=0;
+  const cl=$("#sClose");if(cl)cl.focus({preventScroll:true});
+}
+function closeSheet(){
+  try{history.replaceState(null,"",location.pathname+location.search)}catch(e){location.hash=""}
+  renderSheet();
+}
+window.addEventListener("hashchange",()=>{const id=currentSheetId();renderSheet();if(id)track("view_fiche",{id})});
+
+/* ============ ÉVÉNEMENTS ============ */
+function goResults(){const r=$("#resultats");if(r)r.scrollIntoView({behavior:"smooth",block:"start"})}
+document.addEventListener("click",e=>{
+  const tr=e.target.closest("[data-track]");if(tr)track(tr.dataset.track,{id:tr.dataset.id||""});
+  const mc=e.target.closest("[data-mc]");if(mc){communeCat=mc.dataset.mc;document.querySelectorAll("[data-mc]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.mc===communeCat)));if(COMMUNE)COMMUNE.refresh();return}
+  const g=e.target.closest("[data-go]");if(g){S.cat=g.dataset.go;S.view="list";S.showAll=true;renderControls();renderResults();goResults();return}
+  const tab=e.target.closest("[data-cat]");if(tab){S.cat=tab.dataset.cat;S.view=S.view;renderControls();renderResults();return}
+  const f=e.target.closest("[data-f]");if(f){S[f.dataset.f]=!S[f.dataset.f];renderControls();renderResults();return}
+  const v=e.target.closest("[data-view]");if(v){S.view=v.dataset.view;renderControls();renderResults();return}
+  const lg=e.target.closest("[data-lang]");if(lg){S.lang=lg.dataset.lang;store.set("os_lang",S.lang);renderAll();return}
+  const cu=e.target.closest("[data-cur]");if(cu){S.cur=cu.dataset.cur;store.set("os_cur",S.cur);renderAll();return}
+  const nv=e.target.closest("[data-nav]");if(nv){const k=nv.dataset.nav;
+    if(k==="home"){S.cat="all";S.view="list";S.showAll=false;S.q="";$("#q").value="";renderControls();renderResults();window.scrollTo({top:0,behavior:"smooth"})}
+    else if(k==="map"||k==="carte"||k==="partenaires"){const r=$("#"+(k==="map"?"carte":k));if(r)r.scrollIntoView({behavior:"smooth",block:"start"})}
+    else{S.cat=k;S.view="list";S.showAll=true;renderControls();renderResults();goResults()}return}
+  if(e.target.closest("#seeAll")){S.showAll=true;renderResults();return}
+  if(e.target.closest("#clr")){S.q="";S.cat="all";S.near=S.open=S.en=false;S.showAll=true;$("#q").value="";renderControls();renderResults();return}
+  const mk=e.target.closest("[data-mid]");if(mk){S.sel=mk.dataset.mid;renderResults();return}
+  if(e.target.closest("#sClose")){closeSheet();return}
+  const ga=e.target.closest("[data-gal]");if(ga){const r=$("#rail");r.scrollBy({left:r.clientWidth*(+ga.dataset.gal),behavior:"smooth"});return}
+  if(e.target.closest("#pSend")&&e.target.closest("#pSend").getAttribute("aria-disabled")==="true"){e.preventDefault();toast(T().pNoMain)}
+});
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape"&&currentSheetId())closeSheet();
+  const mk=e.target.closest&&e.target.closest("[data-mid]");if(mk&&(e.key==="Enter"||e.key===" ")){e.preventDefault();S.sel=mk.dataset.mid;renderResults()}
+  if(e.target.id==="rail"&&(e.key==="ArrowRight"||e.key==="ArrowLeft")){e.preventDefault();e.target.scrollBy({left:e.target.clientWidth*(e.key==="ArrowRight"?1:-1),behavior:"smooth"})}
+});
+$("#q").addEventListener("input",e=>{S.q=e.target.value;S.showAll=true;if(S.view==="map"&&!S.q)S.view="map";renderControls();renderResults();if(S.q.trim().length===1)goResults()});
+$("#sort").addEventListener("change",e=>{S.sort=e.target.value;renderResults()});
+["pn","pt","pp","pa"].forEach(id=>$("#"+id).addEventListener("input",updatePartner));
+
+/* ============ SEO (JSON-LD) + ANALYTIQUE ============ */
+(function(){
+  const typ={dormir:"Hotel",manger:"Restaurant",visiter:"TouristAttraction"};
+  const ld=LISTINGS.map(it=>({"@context":"https://schema.org","@type":typ[it.categorie],name:it.nom,description:it.description_fr,
+    geo:{"@type":"GeoCoordinates",latitude:it.latitude,longitude:it.longitude},address:{"@type":"PostalAddress",addressLocality:"Ouidah",addressCountry:"BJ"},
+    ...(it.telephone_affiche?{telephone:it.telephone_affiche}:{}),...(it.site_web?{url:it.site_web}:{})}));
+  const s=document.createElement("script");s.type="application/ld+json";s.textContent=JSON.stringify(ld);document.head.appendChild(s);
+  if(CONFIG.plausibleDomain){const p=document.createElement("script");p.defer=true;p.dataset.domain=CONFIG.plausibleDomain;p.src="https://plausible.io/js/script.tagged-events.js";document.head.appendChild(p)}
+})();
+
+/* ============ CARTE (tuiles OpenStreetMap, sans bibliothèque) ============ */
+let MAPA=null,COMMUNE=null,communeCat="all";
+const MERC={
+  px(lat,lng,z){const s=256*Math.pow(2,z),sn=Math.sin(lat*Math.PI/180);return{x:(lng+180)/360*s,y:(0.5-Math.log((1+sn)/(1-sn))/(4*Math.PI))*s}},
+  ll(x,y,z){const s=256*Math.pow(2,z),n=Math.PI-2*Math.PI*y/s;return{lat:180/Math.PI*Math.atan(0.5*(Math.exp(n)-Math.exp(-n))),lng:x/s*360-180}}
+};
+function selCardHTML(it){
+  const t=T(),c=cta(it);
+  return `<article class="card cat-${it.categorie} pm"><div class="selrow"><a class="open selph" href="#fiche-${esc(it.id)}" tabindex="-1" aria-hidden="true"><div class="ph cat-${it.categorie}"><div class="fb">${ICON[it.categorie]}<b>${esc(it.nom)}</b></div>${imgTag(it,0)}</div></a><div class="selin"><a class="open" href="#fiche-${esc(it.id)}"><h3 style="font-size:1.2rem">${esc(it.nom)}</h3></a><div class="meta"><span>${esc(catName(it.categorie))}</span><span>${esc(it.quartier)}</span><span>${t.km(fmtKm(it.km))}</span></div><div class="acts" style="padding:12px 0 0"><a class="btn ${c.wa?"wa":"alt"}" href="${esc(c.href)}" target="_blank" rel="noopener" data-track="${c.ev}" data-id="${esc(it.id)}">${c.wa?ICON.wa:""}${esc(c.short)}</a><a class="btn alt" href="#fiche-${esc(it.id)}">${S.lang==="en"?"Details":"Fiche"}</a></div></div></div></article>`;
+}
+function createMap(host,getItems){
+  const x=X[S.lang];
+  host.innerHTML=`<div class="mapwrap"><div class="map" tabindex="0" role="application" aria-label="${esc(x.mapAria)}"><div class="tiles"></div><div class="mk-layer"></div><div class="mviews"><button type="button" data-v="all">${esc(x.mapAll)}</button><button type="button" data-v="centre">${esc(x.mapCentre)}</button></div><div class="mctl"><button type="button" data-z="1" aria-label="Zoom +">+</button><button type="button" data-z="-1" aria-label="Zoom −">−</button></div><div class="mattr" hidden><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a></div><div class="mnote" hidden>${esc(x.mapNoTiles)} <a href="https://www.google.com/maps/search/?api=1&query=Ouidah%2C+Benin" target="_blank" rel="noopener" style="font-weight:700">${esc(x.mapOpen)}</a> · <button type="button" data-osm>${esc(x.mapEmbed)}</button></div></div><p class="mhint">${esc(x.mapHint)}</p><div class="msel"></div></div>`;
+  const map=host.querySelector(".map"),tl=host.querySelector(".tiles"),lay=host.querySelector(".mk-layer"),attr=host.querySelector(".mattr"),note=host.querySelector(".mnote"),selBox=host.querySelector(".msel");
+  const B=CONFIG.communeBounds,MINZ=8,MAXZ=18,px=MERC.px,ll=MERC.ll;
+  const v={lat:6.4,lng:2.1,z:11},tiles=new Map();
+  let sel=null,ok=0,bad=0,moved=false,lastW=0,ro=null;
+
+  function fitAll(){
+    const W=map.clientWidth||320,H=map.clientHeight||340;let z=MAXZ;
+    for(;z>MINZ;z--){const a=px(B[0][0],B[0][1],z),b=px(B[1][0],B[1][1],z);if(Math.abs(b.x-a.x)<=W*.94&&Math.abs(a.y-b.y)<=H*.94)break}
+    v.z=z;v.lat=(B[0][0]+B[1][0])/2;v.lng=(B[0][1]+B[1][1])/2;
+  }
+  function drawTiles(W,H,ox,oy){
+    const n=Math.pow(2,v.z),x0=Math.floor(ox/256),x1=Math.floor((ox+W)/256),y0=Math.floor(oy/256),y1=Math.floor((oy+H)/256),keep=new Set();
+    for(let ty=y0;ty<=y1;ty++)for(let tx=x0;tx<=x1;tx++){
+      if(ty<0||ty>=n)continue;
+      const wx=((tx%n)+n)%n,key=v.z+"/"+wx+"/"+ty+"@"+tx;keep.add(key);
+      let im=tiles.get(key);
+      if(!im){
+        im=new Image();im.className="tile";im.alt="";im.draggable=false;im.decoding="async";
+        im.onload=()=>{ok++;attr.hidden=false;note.hidden=true};
+        im.onerror=()=>{bad++;if(!ok&&bad>=3)note.hidden=false};
+        im.src=`https://tile.openstreetmap.org/${v.z}/${wx}/${ty}.png`;
+        tl.appendChild(im);tiles.set(key,im);
+      }
+      im.style.transform=`translate(${tx*256-ox}px,${ty*256-oy}px)`;
+    }
+    tiles.forEach((im,key)=>{if(!keep.has(key)){im.remove();tiles.delete(key)}});
+  }
+  function drawMarkers(W,H,ox,oy){
+    const items=getItems();
+    const pts=items.map(it=>{const p=px(it.latitude,it.longitude,v.z);return{it,x:p.x-ox,y:p.y-oy}}).filter(p=>p.x>-60&&p.x<W+60&&p.y>-60&&p.y<H+60);
+    const used=new Array(pts.length).fill(false),groups=[];
+    pts.forEach((p,i)=>{
+      if(used[i])return;used[i]=true;const g=[p];
+      if(p.it.id!==sel)pts.forEach((q,j)=>{if(!used[j]&&q.it.id!==sel&&Math.hypot(p.x-q.x,p.y-q.y)<38){used[j]=true;g.push(q)}});
+      groups.push(g);
+    });
+    const c=px(CONFIG.center.lat,CONFIG.center.lng,v.z);
+    let h=`<span class="ctr" style="transform:translate(${(c.x-ox).toFixed(1)}px,${(c.y-oy).toFixed(1)}px) rotate(45deg)" title="${esc(T().centre)}"></span>`;
+    groups.forEach(g=>{
+      if(g.length===1){const p=g[0],it=p.it;
+        h+=`<button type="button" class="pin cat-${it.categorie}${sel===it.id?" sel":""}" data-pid="${esc(it.id)}" style="transform:translate(${p.x.toFixed(1)}px,${p.y.toFixed(1)}px)" aria-label="${esc(it.nom)}">${ICON[it.categorie]}</button>`;
+      }else{
+        const cx=g.reduce((a,p)=>a+p.x,0)/g.length,cy=g.reduce((a,p)=>a+p.y,0)/g.length;
+        h+=`<button type="button" class="pin clu" data-cl="${(cx+ox).toFixed(1)},${(cy+oy).toFixed(1)}" style="transform:translate(${cx.toFixed(1)}px,${cy.toFixed(1)}px)" aria-label="${g.length}">${g.length}</button>`;
+      }
+    });
+    lay.innerHTML=h;
+  }
+  function render(){
+    const W=map.clientWidth,H=map.clientHeight;if(!W||!H)return;
+    const c=px(v.lat,v.lng,v.z),ox=c.x-W/2,oy=c.y-H/2;
+    drawTiles(W,H,ox,oy);drawMarkers(W,H,ox,oy);
+  }
+  function showSel(){const it=sel&&getItems().find(i=>i.id===sel);if(!it){sel=null;selBox.innerHTML="";return}selBox.innerHTML=selCardHTML(it)}
+  function setView(lat,lng,z){v.lat=Math.max(-80,Math.min(80,lat));v.lng=lng;v.z=Math.max(MINZ,Math.min(MAXZ,z));render()}
+  function zoomAt(dz,cx,cy){
+    const W=map.clientWidth,H=map.clientHeight;cx=cx==null?W/2:cx;cy=cy==null?H/2:cy;
+    const nz=Math.max(MINZ,Math.min(MAXZ,v.z+dz));if(nz===v.z)return;
+    const c=px(v.lat,v.lng,v.z),pt=ll(c.x-W/2+cx,c.y-H/2+cy,v.z),p=px(pt.lat,pt.lng,nz),n=ll(p.x-(cx-W/2),p.y-(cy-H/2),nz);
+    moved=true;setView(n.lat,n.lng,nz);
+  }
+  const ptr=new Map();let drag=null,pinch=0;
+  map.addEventListener("pointerdown",e=>{
+    if(e.target.closest(".mctl,.mviews"))return;
+    ptr.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(ptr.size===1)drag={id:e.pointerId,x:e.clientX,y:e.clientY,on:false};
+    if(ptr.size===2){const [a,b]=[...ptr.values()];pinch=Math.hypot(a.x-b.x,a.y-b.y);drag=null}
+  });
+  map.addEventListener("pointermove",e=>{
+    if(!ptr.has(e.pointerId))return;
+    ptr.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(ptr.size===2&&pinch){
+      const [a,b]=[...ptr.values()],d=Math.hypot(a.x-b.x,a.y-b.y),r=d/pinch,rc=map.getBoundingClientRect();
+      if(r>1.45){pinch=d;zoomAt(1,(a.x+b.x)/2-rc.left,(a.y+b.y)/2-rc.top)}
+      else if(r<.69){pinch=d;zoomAt(-1,(a.x+b.x)/2-rc.left,(a.y+b.y)/2-rc.top)}
+      return;
+    }
+    if(!drag||drag.id!==e.pointerId)return;
+    const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+    if(!drag.on){if(Math.hypot(dx,dy)<6)return;drag.on=true;try{map.setPointerCapture(e.pointerId)}catch(_){}}
+    const c=px(v.lat,v.lng,v.z),n=ll(c.x-dx,c.y-dy,v.z);
+    drag.x=e.clientX;drag.y=e.clientY;moved=true;v.lat=n.lat;v.lng=n.lng;render();
+  });
+  const end=e=>{ptr.delete(e.pointerId);if(ptr.size<2)pinch=0;if(drag&&drag.id===e.pointerId)drag=null};
+  map.addEventListener("pointerup",end);map.addEventListener("pointercancel",end);
+  map.addEventListener("wheel",e=>{
+    if(!(e.ctrlKey||e.metaKey))return;e.preventDefault();
+    if(Date.now()-lastW<220)return;lastW=Date.now();
+    const rc=map.getBoundingClientRect();zoomAt(e.deltaY<0?1:-1,e.clientX-rc.left,e.clientY-rc.top);
+  },{passive:false});
+  map.addEventListener("dblclick",e=>{
+    if(e.target.closest(".pin,.mctl,.mviews"))return;
+    const rc=map.getBoundingClientRect();zoomAt(1,e.clientX-rc.left,e.clientY-rc.top);
+  });
+  map.addEventListener("keydown",e=>{
+    if(e.target!==map)return;
+    const k=e.key,step=80;let dx=0,dy=0;
+    if(k==="ArrowLeft")dx=-step;else if(k==="ArrowRight")dx=step;else if(k==="ArrowUp")dy=-step;else if(k==="ArrowDown")dy=step;
+    else if(k==="+"||k==="="){zoomAt(1);return}else if(k==="-"){zoomAt(-1);return}else return;
+    e.preventDefault();const c=px(v.lat,v.lng,v.z),n=ll(c.x+dx,c.y+dy,v.z);moved=true;v.lat=n.lat;v.lng=n.lng;render();
+  });
+  map.addEventListener("click",e=>{
+    if(e.target.closest("[data-osm]")){
+      const f=document.createElement("iframe");f.className="osmframe";f.title=x.mapAria;f.loading="lazy";
+      f.src="https://www.openstreetmap.org/export/embed.html?bbox="+[B[0][1],B[0][0],B[1][1],B[1][0]].join(",")+"&layer=mapnik";
+      map.replaceWith(f);return;
+    }
+    const z=e.target.closest("[data-z]");if(z){zoomAt(+z.dataset.z);return}
+    const vb=e.target.closest("[data-v]");
+    if(vb){if(vb.dataset.v==="all"){fitAll();moved=false}else{v.lat=CONFIG.center.lat;v.lng=CONFIG.center.lng;v.z=14;moved=true}render();return}
+    const p=e.target.closest("[data-pid]");
+    if(p){sel=p.dataset.pid;showSel();render();track("map_pin",{id:sel});return}
+    const c=e.target.closest("[data-cl]");
+    if(c){const [wx,wy]=c.dataset.cl.split(",").map(Number),q=ll(wx,wy,v.z);moved=true;setView(q.lat,q.lng,v.z+2)}
+  });
+  fitAll();render();
+  if(typeof ResizeObserver!=="undefined"){ro=new ResizeObserver(()=>{if(!moved)fitAll();render()});ro.observe(map)}
+  return{
+    refresh(){showSel();render()},
+    destroy(){if(ro)ro.disconnect();tiles.clear();host.innerHTML=""}
+  };
+}
+function mountCommune(){
+  const host=$("#mapB");if(!host)return;
+  const x=X[S.lang],t=T();
+  $("#carteT").textContent=x.mapT;$("#carteL").textContent=x.mapLead;
+  $("#carteChips").innerHTML=["all","dormir","manger","visiter"].map(c=>`<button type="button" class="chip" data-mc="${c}" aria-pressed="${communeCat===c}">${c==="all"?t.tabAll:catName(c)}</button>`).join("");
+  $("#carteLeg").innerHTML=["dormir","manger","visiter"].map(c=>`<span><i style="background:var(--c-${c})"></i>${esc(catName(c))}</span>`).join("")+`<span><i style="background:var(--gold);border-radius:2px;transform:rotate(45deg)"></i>${esc(t.centre)}</span>`;
+  if(COMMUNE)COMMUNE.destroy();
+  COMMUNE=createMap(host,()=>LISTINGS.filter(i=>communeCat==="all"||i.categorie===communeCat));
+}
+
+/* ============ SECTIONS ÉDITORIALES ============ */
+const X={
+fr:{howT:"Comment ça marche",howS:"Trois étapes, sans inscription ni paiement sur le site.",
+ steps:[["Choisissez","Cherchez un hôtel, un restaurant ou un site à visiter. Filtrez par distance et regardez le plan."],["Écrivez","Le bouton WhatsApp ouvre une conversation avec l'établissement, message déjà rédigé."],["Confirmez","Convenez des dates et du tarif directement avec lui. Citez votre code Ouidah Séjour."]],
+ vodT:"Les Vodun Days à Ouidah",vodP:"Rendez-vous annuel de célébration des religions et cultures endogènes du Bénin, dans la cité historique de Ouidah, à une quarantaine de kilomètres de Cotonou.",
+ stats:[["4e","édition, du 2 au 9 janvier 2027"],["8","jours de festivités, contre 3 lors des éditions précédentes"],["740 668","participants à l'édition 2026, selon l'INStaD"],["7","grands spectacles à l'Arène au programme"]],
+ vodN:"Le Village des festivités ouvre dès 10 h, avec des DJ chaque soir. Programme complet et jours fériés à confirmer sur le site officiel des Vodun Days.",
+ sitT:"Les sites à ne pas manquer",seeSheet:"Voir la fiche",seeOnMap:"Voir sur la carte",
+ sites:[{id:"porte-du-non-retour",n:"Porte du Non-Retour",d:"Mémorial de la traite négrière, au bout de la Route des Esclaves."},
+  {id:"temple-des-pythons",n:"Temple des Pythons",d:"Temple où des pythons sont vénérés. Visite guidée possible."},
+  {id:"foret-sacree-de-kpasse",n:"Forêt sacrée de Kpassè",d:"Grands arbres centenaires et statues de divinités vodun, citée parmi les sites incontournables de Ouidah."},
+  {id:"place-chacha",n:"Place aux enchères (place Chacha)",d:"Ancienne place des ventes d'esclaves, point de départ de la Route des Esclaves."},
+  {id:"basilique-de-ouidah",n:"Basilique de l'Immaculée Conception",d:"Église du début des années 1900, juste en face du Temple des Pythons."},
+  {id:"arene-de-ouidah",n:"L'Arène, sur le littoral",q:"Arène de Ouidah plage Bénin",img:"images/arene-de-ouidah-1.jpg",d:"Sur la côte, l'Arène accueille les grands spectacles des Vodun Days, avec le Village des festivités."}],
+ rouT:"Idées de parcours",
+ rou:[{t:"Une journée dans le centre historique",d:"Du temple à la Route des Esclaves, une journée bien remplie.",s:[["temple-des-pythons","Matin : Temple des Pythons"],["basilique-de-ouidah","Juste en face : la Basilique"],["alozo","Déjeuner : Alôzô, tout près du temple"],["place-chacha","Après-midi : Place aux enchères, départ de la Route des Esclaves"],["porte-du-non-retour","Puis : Porte du Non-Retour"],["blue-moon-bar-grill","Dîner : Blue Moon bar & grill"]]},
+  {t:"Séjour face à l'océan",d:"Pour dormir du côté de la plage des festivités.",s:[["la-casa-del-papa","Dormir : La Casa Del Papa"],["nature-luxury-lodge","Option calme : Nature Luxury Lodge"],["porte-du-non-retour","Visite : Porte du Non-Retour"]]},
+  {t:"Simple et au cœur de la ville",d:"Des adresses proches du centre, sans fioritures.",s:[["residence-mga","Dormir : Résidence MGA"],["restaurant-l-amicale","Déjeuner : Restaurant L'Amicale"],["kole","Dîner : Kolè"],["temple-des-pythons","Visite : Temple des Pythons"]]}],
+ mapT:"Toute la commune de Ouidah",mapLead:"Faites glisser la carte pour explorer toute la commune. Touchez un repère pour voir l'adresse, la fiche et écrire sur WhatsApp. Fond de carte OpenStreetMap.",mapAll:"Toute la commune",mapCentre:"Centre historique",mapAria:"Carte de la commune de Ouidah avec les adresses du site",mapNoTiles:"Le fond de carte n'a pas pu se charger. Les repères restent à leur place.",mapOpen:"Ouvrir Ouidah dans Google Maps",mapEmbed:"Afficher la carte OpenStreetMap",mapHint:"Faites glisser pour déplacer, boutons + et − ou double clic pour zoomer. Sur ordinateur, Ctrl + molette zoome aussi.",heroCap:"Porte du Non-Retour, Ouidah",
+ dnav:[["dormir","Dormir"],["manger","Manger"],["visiter","Visiter"],["carte","Carte"],["partenaires","Partenaires"]],
+ conT:"Besoin d'aide pour choisir ?",conP:"Dites-nous vos dates et le nombre de personnes. Nous vous conseillons sur WhatsApp.",
+ fNavT:"Navigation",fSrcT:"Sources",fnav:[["#resultats","Trouver une adresse"],["#comment","Comment ça marche"],["#vodun","Les Vodun Days"],["#parcours","Parcours"],["#partenaires","Devenir partenaire"],["#infos","Infos pratiques"]],srcNames:["Gouvernement du Bénin","Afrik.com","Benin Web TV"]},
+en:{howT:"How it works",howS:"Three steps, no sign-up and no payment on the site.",
+ steps:[["Choose","Look for a hotel, a restaurant or a place to visit. Filter by distance and check the map."],["Message","The WhatsApp button opens a chat with the venue, message already written."],["Confirm","Agree dates and price directly with them. Quote your Ouidah Séjour code."]],
+ vodT:"The Vodun Days in Ouidah",vodP:"An annual celebration of Benin's indigenous religions and cultures, held in the historic city of Ouidah, about 40 km from Cotonou.",
+ stats:[["4th","edition, 2 to 9 January 2027"],["8","days of festivities, up from 3 in earlier editions"],["740,668","participants in the 2026 edition, per INStaD"],["7","major shows at the Arena in the programme"]],
+ vodN:"The Festival Village opens at 10 am, with DJs every evening. Full programme and public holidays to be confirmed on the official Vodun Days website.",
+ sitT:"Places not to miss",seeSheet:"See details",seeOnMap:"See on map",
+ sites:[{id:"porte-du-non-retour",n:"Door of No Return",d:"Memorial to the slave trade, at the end of the Route des Esclaves."},
+  {id:"temple-des-pythons",n:"Temple of Pythons",d:"A temple where pythons are venerated. Guided visits available."},
+  {id:"foret-sacree-de-kpasse",n:"Kpassè Sacred Forest",d:"Century-old trees and statues of Vodun deities, listed among Ouidah's must-see sites."},
+  {id:"place-chacha",n:"Auction Square (Chacha Square)",d:"Former slave auction square, the starting point of the Route des Esclaves."},
+  {id:"basilique-de-ouidah",n:"Basilica of the Immaculate Conception",d:"Church from the early 1900s, right across from the Temple of Pythons."},
+  {id:"arene-de-ouidah",n:"The Arena, on the seafront",q:"Arène de Ouidah plage Bénin",img:"images/arene-de-ouidah-1.jpg",d:"On the coast, the Arena hosts the major Vodun Days shows, next to the Festival Village."}],
+ rouT:"Itinerary ideas",
+ rou:[{t:"A day in the historic centre",d:"From the temple to the Route des Esclaves, a full day.",s:[["temple-des-pythons","Morning: Temple of Pythons"],["basilique-de-ouidah","Right across: the Basilica"],["alozo","Lunch: Alôzô, right next to the temple"],["place-chacha","Afternoon: Auction Square, start of the Route des Esclaves"],["porte-du-non-retour","Then: Door of No Return"],["blue-moon-bar-grill","Dinner: Blue Moon bar & grill"]]},
+  {t:"Staying by the ocean",d:"To sleep near the festival beach.",s:[["la-casa-del-papa","Stay: La Casa Del Papa"],["nature-luxury-lodge","Quiet option: Nature Luxury Lodge"],["porte-du-non-retour","Visit: Door of No Return"]]},
+  {t:"Simple and central",d:"Places close to the centre, no frills.",s:[["residence-mga","Stay: Résidence MGA"],["restaurant-l-amicale","Lunch: Restaurant L'Amicale"],["kole","Dinner: Kolè"],["temple-des-pythons","Visit: Temple of Pythons"]]}],
+ mapT:"The whole commune of Ouidah",mapLead:"Drag the map to explore the whole commune. Tap a marker to see the place, its page and message it on WhatsApp. Base map by OpenStreetMap.",mapAll:"Whole commune",mapCentre:"Historic centre",mapAria:"Map of the commune of Ouidah with the places listed on this site",mapNoTiles:"The base map could not load. Markers stay in place.",mapOpen:"Open Ouidah in Google Maps",mapEmbed:"Show the OpenStreetMap map",mapHint:"Drag to move, use the + and − buttons or double-click to zoom. On a computer, Ctrl + scroll also zooms.",heroCap:"Door of No Return, Ouidah",
+ dnav:[["dormir","Stay"],["manger","Eat"],["visiter","Visit"],["carte","Map"],["partenaires","Partners"]],
+ conT:"Need help choosing?",conP:"Tell us your dates and how many people. We'll advise you on WhatsApp.",
+ fNavT:"Navigation",fSrcT:"Sources",fnav:[["#resultats","Find a place"],["#comment","How it works"],["#vodun","The Vodun Days"],["#parcours","Itineraries"],["#partenaires","Become a partner"],["#infos","Practical info"]],srcNames:["Government of Benin","Afrik.com","Benin Web TV"]}
+};
+const SRC=["https://www.gouv.bj/article/3788/vodun-days-2027-semaine-celebration-transmission-rayonnement-patrimoine-vodun-ouidah/","https://www.afrik.com/vodun-days-2027-au-benin-8-jours-de-festivites-a-ouidah-et-des-vols-speciaux-prevus-depuis-paris","https://beninwebtv.bj/benin-le-programme-officiel-des-vodun-days-2027-devoile/"];
+function renderExtra(){
+  const x=X[S.lang],t=T();
+  $("#dnav").innerHTML=x.dnav.map(([k,l])=>`<button type="button" data-nav="${k}">${esc(l)}</button>`).join("");
+  const fig=$("#heroFig");
+  fig.innerHTML=`<img src="images/porte-du-non-retour-1.jpg" alt="${esc(x.heroCap)}" width="1000" height="667"><figcaption>${esc(x.heroCap)}</figcaption>`;
+  fig.hidden=false;
+  fig.querySelector("img").addEventListener("error",()=>{fig.hidden=true});
+  $("#howT").textContent=x.howT;$("#howS").textContent=x.howS;
+  $("#steps").innerHTML=x.steps.map(([a,b])=>`<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join("");
+  $("#vodT").textContent=x.vodT;$("#vodP").textContent=x.vodP;$("#vodN").textContent=x.vodN;
+  $("#stats").innerHTML=x.stats.map(([n,l])=>`<div><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("");
+  $("#sitT").textContent=x.sitT;
+  $("#sitG").innerHTML=x.sites.map(s=>{
+    const it=s.id&&byId(s.id),href=it?`#fiche-${it.id}`:`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.q)}`,ext=it?"":' target="_blank" rel="noopener"';
+    return `<article class="card cat-visiter"><a class="open" href="${esc(href)}"${ext}><div class="ph cat-visiter" style="aspect-ratio:16/9"><div class="fb">${ICON.visiter}<b>${esc(s.n)}</b></div>${it?imgTag(it,0):(s.img?`<img src="${esc(s.img)}" alt="${esc(s.n)}" loading="lazy" width="800" height="640">`:"")}</div><div class="cbody"><h3>${esc(s.n)}</h3><p style="margin:8px 0 0;color:var(--muted)">${esc(s.d)}</p></div></a><div class="acts"><a class="btn alt" href="${esc(href)}"${ext}${it?"":' data-track="click_itineraire" data-id="'+esc(s.n)+'"'}>${it?x.seeSheet:ICON.route+x.seeOnMap}</a></div></article>`}).join("");
+  $("#rouT").textContent=x.rouT;
+  $("#rouG").innerHTML=x.rou.map(r=>`<article class="route"><h3>${esc(r.t)}</h3><p>${esc(r.d)}</p><ol>${r.s.map(([id,l])=>`<li><a href="#fiche-${esc(id)}">${esc(l)}</a></li>`).join("")}</ol></article>`).join("");
+  const m=mainWa(t.msgHelp),c=$("#contact");c.hidden=!m;
+  $("#conT").textContent=x.conT;$("#conP").textContent=x.conP;
+  $("#conB").innerHTML=m?`<a class="btn wa" href="${esc(m)}" target="_blank" rel="noopener" data-track="click_whatsapp" data-id="aide">${ICON.wa}${esc(t.askTeam)}</a>`:"";
+  $("#foot").innerHTML=`<div class="fcols"><div><h4>${esc(CONFIG.siteName)}</h4><p style="margin:0">${t.foot.replace(/^<b>.*?<\/b>/,"").trim()}</p></div><div><h4>${x.fNavT}</h4>${x.fnav.map(([h,l])=>`<a href="${h}">${esc(l)}</a>`).join("")}</div><div><h4>${x.fSrcT}</h4>${SRC.map((u,i)=>`<a href="${u}" target="_blank" rel="noopener">${esc(x.srcNames[i])}</a>`).join("")}</div></div>`;
+}
+
+/* ============ DÉMARRAGE ============ */
+renderAll();
+setInterval(tick,30000);
+if(currentSheetId())renderSheet();
+</script>
+
+</body>
+</html>
